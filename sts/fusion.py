@@ -407,6 +407,11 @@ def fuse(qc, costs="aer", mode="dp", max_qubit=5):
 
 def fuse_ops(qc, costs="aer", mode="dp", max_qubit=5):
     """The fused op list itself (None if qc has fewer than 2 ops)."""
+    return fuse_fops(to_fops(qc), costs, mode, max_qubit)
+
+
+def fuse_fops(ops, costs="aer", mode="dp", max_qubit=5):
+    """fuse_ops on an FOp list (None if it has fewer than 2 ops)."""
     if mode not in ("dp", "diag+dp"):
         raise ValueError(f"mode must be 'dp' or 'diag+dp', not {mode!r}")
     if isinstance(costs, str):
@@ -419,7 +424,6 @@ def fuse_ops(qc, costs="aer", mode="dp", max_qubit=5):
         widths = [w for w in range(1, max_qubit + 1)
                   if f"dense/{w}" in cm.t or f"diag/{w}" in cm.t]
         max_qubit = max(widths) if widths else 1
-    ops = to_fops(qc)
     if len(ops) < 2:
         return None
     passes = ([diagonal_pass] if mode == "diag+dp" else []) + [

@@ -103,9 +103,13 @@ def encode(qc):
 
 def write_qops(qc, path):
     """Write qc as a .qops file. Returns the number of ops written."""
-    ops = encode(qc)
+    return pack(qc.num_qubits, encode(qc), path)
+
+
+def pack(n, ops, path):
+    """Write ops (encode's tuples) on n qubits as a .qops file. Returns the number of ops written."""
     out = bytearray(MAGIC)
-    out += struct.pack("<III", VERSION, qc.num_qubits, len(ops))
+    out += struct.pack("<III", VERSION, n, len(ops))
     for code, qubits, params, mat in ops:
         k = len(qubits)
         out += struct.pack("<BB", int(code), k)

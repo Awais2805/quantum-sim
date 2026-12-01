@@ -8,8 +8,13 @@
            fusion_verbose), op by op, for qft and rqc, n = 4..12.
   fused    every fusion config in bench.variants gives the unfused circuit's state, on
            Statevector and on QuEST (n = 10; uses the cost table given, or a toy one).
+  plan     planner.py: chunk-by-chunk reference execution of the staged plan (swaps
+           stripped, unfused and Aer-fused, several window sizes) vs Qiskit Statevector.
+  staged   staged_runner on the compiler's .qplan (configs full and none, w = 9, 10) from a
+           random product state written to the store file vs Qiskit Statevector, qft and rqc,
+           n = 12, 14. SKIP if runtime/build/quest-linux/staged_runner is not built.
 
-  python verify.py                      # all three
+  python verify.py                      # all
   python verify.py port fused --table results/<host>/cost_table.json
 """
 import argparse
@@ -189,24 +194,91 @@ def check_fused(table, n=10):
     return bad
 
 
+def check_plan():
+    import planner
+    from fusion import fuse
+    bad = []
+    for kind in circuits.KINDS:
+        for n in (6, 8, 10):
+            base = circuits.build(kind, n)
+            prep = circuits.random_product_state(n, seed=5)
+            psi = Statevector(prep).data
+            want = Statevector(prep).evolve(base).data
+            for k, w in ((2, 2), (2, 3), (2, n), (4, 4), (5, 5), (5, max(5, n - 2))):
+                fz = None if k == 2 else (lambda c, k=k: fuse(c, "aer", "dp", max_qubit=k))
+                for init in ("identity", "first_use"):
+                    for order in ("fuse_first",) if fz is None else ("fuse_first", "stage_first"):
+                        p = planner.compile_circuit(base, w, fz, init, order)
+                        got = planner.to_logical(p, planner.execute(p, psi))
+                        ov = float(abs(np.vdot(want, got)))
+                        st = p.stats()
+                        print(f"  {kind} n={n:2d} fuse<={k} w={w:2d} {init:9s} {order:11s}  "
+                              f"stages {st['stages']:3d}  transitions {st['transitions']:3d}  "
+                              f"passes {st['passes']:7.2f}  overlap {ov:.12f}", flush=True)
+                        if ov < 1 - TOL:
+                            bad.append(f"plan {kind} n={n} fuse<={k} w={w} {init} {order}")
+    return bad
+
+
+def check_staged():
+    """None (skip) if staged_runner is not built."""
+    import backends
+    import planner
+    import ppasses
+    import stsc
+    from bench_staged import CONFIGS, RUNNER, run_staged
+    if not RUNNER.exists():
+        return None
+    bad = []
+    with tempfile.TemporaryDirectory(prefix="verify_") as td:
+        plan, store = Path(td) / "plan.qplan", Path(td) / "state.bin"
+        for kind in circuits.KINDS:
+            for n in (12, 14):
+                qc = circuits.build(kind, n)
+                psi = Statevector(circuits.random_product_state(n, seed=5))
+                want = psi.evolve(qc).data
+                for w in (9, 10):
+                    for cfg in ("full", "none"):
+                        prog = stsc.compile_program(qc, mem_budget=stsc.BUFFERS * 16 * 2**w, **CONFIGS[cfg])
+                        assert prog.w == w
+                        # psi in the initial physical order: planner.execute on a plan with no steps
+                        init = planner.execute(planner.Plan(n, w, [], prog.init_phys, init_phys=prog.init_phys), psi.data)
+                        init.astype("<c16").tofile(store)
+                        backends.emit(prog, "qplan", plan)
+                        r = run_staged(plan, store, "keep")
+                        got = ppasses.to_logical(prog, np.fromfile(store, dtype="<c16"))
+                        ov = float(abs(np.vdot(want, got)))
+                        print(f"  {kind} n={n} w={w} {cfg:4s}  stages {r['stages']:>3s}  transitions "
+                              f"{r['transitions']:>3s}  overlap {ov:.12f}", flush=True)
+                        if ov < 1 - TOL:
+                            bad.append(f"staged {kind} n={n} w={w} {cfg}")
+    return bad
+
+
 ABOUT = {
     "mapping": "quest_runner vs Qiskit Statevector, gate by gate (pass: overlap >= 1 - 1e-8)",
     "port": "our Python fuser with Aer's costs vs Aer's own fused op list, op by op",
     "fused": "every bench config vs the unfused circuit, on Statevector and on QuEST",
+    "plan": "planner stages run chunk by chunk vs Qiskit Statevector",
+    "staged": "staged_runner on the compiler's .qplan, state file round trip, vs Qiskit Statevector",
 }
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("checks", nargs="*", default=["mapping", "port", "fused"])
+    ap.add_argument("checks", nargs="*", default=["mapping", "port", "fused", "plan", "staged"])
     ap.add_argument("--table", help="cost table JSON for the 'fused' check (default: a toy table)")
     a = ap.parse_args()
     table = costs.load(a.table) if a.table else TOY_TABLE
-    run = {"mapping": check_mapping, "port": check_port, "fused": lambda: check_fused(table)}
+    run = {"mapping": check_mapping, "port": check_port, "fused": lambda: check_fused(table),
+           "plan": check_plan, "staged": check_staged}
     failed = []
     for name in a.checks:
         print(f"\n[{name}] {ABOUT[name]}", flush=True)
         bad = run[name]()
+        if bad is None:
+            print(f"{name:8s} SKIP (build runtime/build_staged.sh)", flush=True)
+            continue
         print(f"{name:8s} {'PASS' if not bad else f'FAIL ({len(bad)})'}", flush=True)
         failed += bad
     for b in failed:

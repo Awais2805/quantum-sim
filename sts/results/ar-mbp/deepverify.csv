@@ -1,0 +1,677 @@
+circuit,n,prep,route,config,w,costs,one_minus_F,rel_diff,ok,extra,bytes_ok,stages,transitions,half_swaps,passes
+qft,12,product,qiskit-sv,-,-,-,4.440892098500626e-15,3.3177286158103423e-16,True,,,,,,
+qft,12,product,plain,-,12,-,4.884981308350689e-15,0.0,True,bitwise-equal=True,,,,,
+qft,12,product,full-ram,full,9,aer,4.884981308350689e-15,3.8964746521327253e-16,True,,,,,,
+qft,12,product,staged,full,9,aer,4.884981308350689e-15,3.0804336864629187e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,full-ram,full,9,quest,4.440892098500626e-15,2.755223649244544e-16,True,,,,,,
+qft,12,product,staged,full,9,quest,4.440892098500626e-15,2.755223649244544e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,staged,none,9,aer,4.884981308350689e-15,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,product,staged,none,9,quest,4.884981308350689e-15,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,product,full-ram,no-cleanup,9,aer,4.884981308350689e-15,3.8964746521327253e-16,True,,,,,,
+qft,12,product,staged,no-cleanup,9,aer,4.440892098500626e-15,3.0804336864629187e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,full-ram,no-cleanup,9,quest,4.440892098500626e-15,3.0804336864629187e-16,True,,,,,,
+qft,12,product,staged,no-cleanup,9,quest,4.440892098500626e-15,3.0804336864629187e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,full-ram,no-reorder,9,aer,4.440892098500626e-15,3.2160671867046134e-16,True,,,,,,
+qft,12,product,staged,no-reorder,9,aer,4.884981308350689e-15,3.0804336864629187e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,full-ram,no-reorder,9,quest,4.440892098500626e-15,2.755223649244544e-16,True,,,,,,
+qft,12,product,staged,no-reorder,9,quest,4.440892098500626e-15,2.755223649244544e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,full-ram,identity-init,9,aer,4.884981308350689e-15,4.3563910973868103e-16,True,,,,,,
+qft,12,product,staged,identity-init,9,aer,4.440892098500626e-15,3.709333357924104e-16,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,product,full-ram,identity-init,9,quest,4.440892098500626e-15,4.312607161048086e-16,True,,,,,,
+qft,12,product,staged,identity-init,9,quest,4.440892098500626e-15,4.312607161048086e-16,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,product,full-ram,no-fuse,9,aer,4.440892098500626e-15,2.6167401405202653e-16,True,,,,,,
+qft,12,product,staged,no-fuse,9,aer,4.440892098500626e-15,2.6167401405202653e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,full-ram,no-fuse,9,quest,4.440892098500626e-15,2.6167401405202653e-16,True,,,,,,
+qft,12,product,staged,no-fuse,9,quest,4.440892098500626e-15,2.6167401405202653e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,product,full-ram,full,10,aer,4.440892098500626e-15,3.8964746521327253e-16,True,,,,,,
+qft,12,product,staged,full,10,aer,4.440892098500626e-15,2.755223649244544e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,full-ram,full,10,quest,4.440892098500626e-15,2.755223649244544e-16,True,,,,,,
+qft,12,product,staged,full,10,quest,4.440892098500626e-15,2.755223649244544e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,staged,none,10,aer,4.884981308350689e-15,0.0,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,product,staged,none,10,quest,4.884981308350689e-15,0.0,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,product,full-ram,no-cleanup,10,aer,4.884981308350689e-15,3.8964746521327253e-16,True,,,,,,
+qft,12,product,staged,no-cleanup,10,aer,4.440892098500626e-15,3.0804336864629187e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,full-ram,no-cleanup,10,quest,4.440892098500626e-15,3.0804336864629187e-16,True,,,,,,
+qft,12,product,staged,no-cleanup,10,quest,4.440892098500626e-15,3.0804336864629187e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,full-ram,no-reorder,10,aer,4.440892098500626e-15,3.2160671867046134e-16,True,,,,,,
+qft,12,product,staged,no-reorder,10,aer,4.884981308350689e-15,3.0804336864629187e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,full-ram,no-reorder,10,quest,4.440892098500626e-15,2.755223649244544e-16,True,,,,,,
+qft,12,product,staged,no-reorder,10,quest,4.440892098500626e-15,2.755223649244544e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,full-ram,identity-init,10,aer,4.440892098500626e-15,4.442664642883446e-16,True,,,,,,
+qft,12,product,staged,identity-init,10,aer,4.440892098500626e-15,3.3177286158103423e-16,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,product,full-ram,identity-init,10,quest,4.440892098500626e-15,3.699727817351338e-16,True,,,,,,
+qft,12,product,staged,identity-init,10,quest,4.440892098500626e-15,3.699727817351338e-16,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,product,full-ram,no-fuse,10,aer,4.884981308350689e-15,2.4835250356805527e-16,True,,,,,,
+qft,12,product,staged,no-fuse,10,aer,4.884981308350689e-15,2.4835250356805527e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,full-ram,no-fuse,10,quest,4.884981308350689e-15,2.4835250356805527e-16,True,,,,,,
+qft,12,product,staged,no-fuse,10,quest,4.884981308350689e-15,2.4835250356805527e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,product,full-ram,full,11,aer,4.440892098500626e-15,3.2160671867046134e-16,True,,,,,,
+qft,12,product,staged,full,11,aer,4.884981308350689e-15,3.0804336864629187e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,product,full-ram,full,11,quest,4.440892098500626e-15,2.755223649244544e-16,True,,,,,,
+qft,12,product,staged,full,11,quest,4.440892098500626e-15,2.755223649244544e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,product,staged,none,11,aer,4.884981308350689e-15,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,product,staged,none,11,quest,4.884981308350689e-15,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,product,full-ram,no-cleanup,11,aer,4.440892098500626e-15,4.691976804752303e-16,True,,,,,,
+qft,12,product,staged,no-cleanup,11,aer,4.440892098500626e-15,3.7475093210170103e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,product,full-ram,no-cleanup,11,quest,4.440892098500626e-15,3.0804336864629187e-16,True,,,,,,
+qft,12,product,staged,no-cleanup,11,quest,4.440892098500626e-15,3.0804336864629187e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,product,full-ram,no-reorder,11,aer,4.440892098500626e-15,3.2160671867046134e-16,True,,,,,,
+qft,12,product,staged,no-reorder,11,aer,4.884981308350689e-15,3.0804336864629187e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,product,full-ram,no-reorder,11,quest,4.440892098500626e-15,2.755223649244544e-16,True,,,,,,
+qft,12,product,staged,no-reorder,11,quest,4.440892098500626e-15,2.755223649244544e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,product,full-ram,identity-init,11,aer,4.440892098500626e-15,3.2160671867046134e-16,True,,,,,,
+qft,12,product,staged,identity-init,11,aer,4.884981308350689e-15,3.0804336864629187e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,product,full-ram,identity-init,11,quest,4.440892098500626e-15,2.755223649244544e-16,True,,,,,,
+qft,12,product,staged,identity-init,11,quest,4.440892098500626e-15,2.755223649244544e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,product,full-ram,no-fuse,11,aer,4.440892098500626e-15,2.5401906923994815e-16,True,,,,,,
+qft,12,product,staged,no-fuse,11,aer,4.440892098500626e-15,2.5401906923994815e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,product,full-ram,no-fuse,11,quest,4.440892098500626e-15,2.5401906923994815e-16,True,,,,,,
+qft,12,product,staged,no-fuse,11,quest,4.440892098500626e-15,2.5401906923994815e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,qiskit-sv,-,-,-,7.327471962526033e-15,3.343055962604017e-16,True,,,,,,
+qft,16,product,plain,-,16,-,7.327471962526033e-15,0.0,True,bitwise-equal=True,,,,,
+qft,16,product,full-ram,full,9,aer,7.771561172376096e-15,3.4869586721090504e-16,True,,,,,,
+qft,16,product,staged,full,9,aer,7.771561172376096e-15,3.5191251597643277e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,full-ram,full,9,quest,7.327471962526033e-15,2.95965973164724e-16,True,,,,,,
+qft,16,product,staged,full,9,quest,7.327471962526033e-15,2.95965973164724e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,staged,none,9,aer,7.327471962526033e-15,0.0,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,product,staged,none,9,quest,7.327471962526033e-15,0.0,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,product,full-ram,no-cleanup,9,aer,7.771561172376096e-15,3.204662092696241e-16,True,,,,,,
+qft,16,product,staged,no-cleanup,9,aer,7.993605777301127e-15,3.4759440746134423e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,full-ram,no-cleanup,9,quest,7.771561172376096e-15,2.95965973164724e-16,True,,,,,,
+qft,16,product,staged,no-cleanup,9,quest,7.771561172376096e-15,2.95965973164724e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,full-ram,no-reorder,9,aer,7.771561172376096e-15,4.4309766661527886e-16,True,,,,,,
+qft,16,product,staged,no-reorder,9,aer,7.993605777301127e-15,5.184868999492144e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,full-ram,no-reorder,9,quest,7.327471962526033e-15,3.57236759592204e-16,True,,,,,,
+qft,16,product,staged,no-reorder,9,quest,7.327471962526033e-15,3.57236759592204e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,full-ram,identity-init,9,aer,7.771561172376096e-15,3.686795439276545e-16,True,,,,,,
+qft,16,product,staged,identity-init,9,aer,7.771561172376096e-15,4.4309766661527886e-16,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,product,full-ram,identity-init,9,quest,7.327471962526033e-15,3.343055962604017e-16,True,,,,,,
+qft,16,product,staged,identity-init,9,quest,7.327471962526033e-15,3.343055962604017e-16,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,product,full-ram,no-fuse,9,aer,7.327471962526033e-15,3.343055962604017e-16,True,,,,,,
+qft,16,product,staged,no-fuse,9,aer,7.327471962526033e-15,3.343055962604017e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,full-ram,no-fuse,9,quest,7.327471962526033e-15,3.343055962604017e-16,True,,,,,,
+qft,16,product,staged,no-fuse,9,quest,7.327471962526033e-15,3.343055962604017e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,product,full-ram,full,12,aer,7.993605777301127e-15,5.52336154029833e-16,True,,,,,,
+qft,16,product,staged,full,12,aer,7.771561172376096e-15,5.604791409640932e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,full-ram,full,12,quest,7.327471962526033e-15,3.5191251597643277e-16,True,,,,,,
+qft,16,product,staged,full,12,quest,7.327471962526033e-15,3.5191251597643277e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,staged,none,12,aer,7.327471962526033e-15,0.0,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,product,staged,none,12,quest,7.327471962526033e-15,0.0,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,product,full-ram,no-cleanup,12,aer,7.771561172376096e-15,4.396760118057895e-16,True,,,,,,
+qft,16,product,staged,no-cleanup,12,aer,7.771561172376096e-15,3.343055962604017e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,full-ram,no-cleanup,12,quest,7.771561172376096e-15,3.3004313212626685e-16,True,,,,,,
+qft,16,product,staged,no-cleanup,12,quest,7.771561172376096e-15,3.3004313212626685e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,full-ram,no-reorder,12,aer,7.993605777301127e-15,4.695741864493675e-16,True,,,,,,
+qft,16,product,staged,no-reorder,12,aer,7.993605777301127e-15,5.184868999492144e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,full-ram,no-reorder,12,quest,7.327471962526033e-15,3.2975700885434214e-16,True,,,,,,
+qft,16,product,staged,no-reorder,12,quest,7.327471962526033e-15,3.2975700885434214e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,full-ram,identity-init,12,aer,7.771561172376096e-15,4.292474285887622e-16,True,,,,,,
+qft,16,product,staged,identity-init,12,aer,7.771561172376096e-15,5.307221394754527e-16,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,product,full-ram,identity-init,12,quest,7.771561172376096e-15,3.4652349762856645e-16,True,,,,,,
+qft,16,product,staged,identity-init,12,quest,7.771561172376096e-15,3.4652349762856645e-16,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,product,full-ram,no-fuse,12,aer,7.771561172376096e-15,3.686795439276545e-16,True,,,,,,
+qft,16,product,staged,no-fuse,12,aer,7.771561172376096e-15,3.686795439276545e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,full-ram,no-fuse,12,quest,7.771561172376096e-15,3.686795439276545e-16,True,,,,,,
+qft,16,product,staged,no-fuse,12,quest,7.771561172376096e-15,3.686795439276545e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,product,full-ram,full,15,aer,7.993605777301127e-15,4.695741864493675e-16,True,,,,,,
+qft,16,product,staged,full,15,aer,7.771561172376096e-15,5.184868999492144e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,full-ram,full,15,quest,7.327471962526033e-15,3.686795439276545e-16,True,,,,,,
+qft,16,product,staged,full,15,quest,7.327471962526033e-15,3.686795439276545e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,staged,none,15,aer,7.327471962526033e-15,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,product,staged,none,15,quest,7.327471962526033e-15,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,product,full-ram,no-cleanup,15,aer,7.771561172376096e-15,3.686795439276545e-16,True,,,,,,
+qft,16,product,staged,no-cleanup,15,aer,7.771561172376096e-15,3.5218063983702564e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,full-ram,no-cleanup,15,quest,7.327471962526033e-15,3.108978894729303e-16,True,,,,,,
+qft,16,product,staged,no-cleanup,15,quest,7.327471962526033e-15,3.108978894729303e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,full-ram,no-reorder,15,aer,7.993605777301127e-15,4.695741864493675e-16,True,,,,,,
+qft,16,product,staged,no-reorder,15,aer,7.771561172376096e-15,5.184868999492144e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,full-ram,no-reorder,15,quest,7.327471962526033e-15,3.686795439276545e-16,True,,,,,,
+qft,16,product,staged,no-reorder,15,quest,7.327471962526033e-15,3.686795439276545e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,full-ram,identity-init,15,aer,7.993605777301127e-15,4.695741864493675e-16,True,,,,,,
+qft,16,product,staged,identity-init,15,aer,7.771561172376096e-15,5.184868999492144e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,product,full-ram,identity-init,15,quest,7.327471962526033e-15,3.686795439276545e-16,True,,,,,,
+qft,16,product,staged,identity-init,15,quest,7.327471962526033e-15,3.686795439276545e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,product,full-ram,no-fuse,15,aer,7.327471962526033e-15,3.108978894729303e-16,True,,,,,,
+qft,16,product,staged,no-fuse,15,aer,7.327471962526033e-15,3.108978894729303e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,product,full-ram,no-fuse,15,quest,7.327471962526033e-15,3.108978894729303e-16,True,,,,,,
+qft,16,product,staged,no-fuse,15,quest,7.327471962526033e-15,3.108978894729303e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,20,product,plain,-,20,-,9.103828801926284e-15,0.0,True,bitwise-equal=True,,,,,
+qft,20,product,full-ram,full,14,aer,9.103828801926284e-15,6.361461215997848e-16,True,,,,,,
+qft,20,product,staged,full,14,aer,9.325873406851315e-15,4.771095911998386e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,product,full-ram,full,14,quest,9.103828801926284e-15,4.632659093321247e-16,True,,,,,,
+qft,20,product,staged,full,14,quest,9.103828801926284e-15,4.632659093321247e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,product,staged,none,14,aer,9.103828801926284e-15,0.0,True,stages=7 trans=7 (half 0) bytes == pred,True,7,7,0,14.0
+qft,20,product,staged,none,14,quest,9.103828801926284e-15,0.0,True,stages=7 trans=7 (half 0) bytes == pred,True,7,7,0,14.0
+qft,20,product,full-ram,no-fuse,14,aer,9.103828801926284e-15,3.2729447939477243e-16,True,,,,,,
+qft,20,product,staged,no-fuse,14,aer,9.103828801926284e-15,3.2729447939477243e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,product,full-ram,no-fuse,14,quest,9.103828801926284e-15,3.2729447939477243e-16,True,,,,,,
+qft,20,product,staged,no-fuse,14,quest,9.103828801926284e-15,3.2729447939477243e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,product,full-ram,no-reorder,14,aer,9.325873406851315e-15,6.59119040238456e-16,True,,,,,,
+qft,20,product,staged,no-reorder,14,aer,9.325873406851315e-15,6.361461215997848e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,product,full-ram,no-reorder,14,quest,9.103828801926284e-15,4.879018030580769e-16,True,,,,,,
+qft,20,product,staged,no-reorder,14,quest,9.103828801926284e-15,4.879018030580769e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,product,full-ram,full,17,aer,9.325873406851315e-15,6.899973469910192e-16,True,,,,,,
+qft,20,product,staged,full,17,aer,9.325873406851315e-15,6.59119040238456e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,product,full-ram,full,17,quest,9.103828801926284e-15,3.6388774951068096e-16,True,,,,,,
+qft,20,product,staged,full,17,quest,9.103828801926284e-15,3.6388774951068096e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,product,staged,none,17,aer,9.103828801926284e-15,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,20,product,staged,none,17,quest,9.103828801926284e-15,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,20,product,full-ram,no-fuse,17,aer,9.103828801926284e-15,3.9712329602480026e-16,True,,,,,,
+qft,20,product,staged,no-fuse,17,aer,9.103828801926284e-15,3.9712329602480026e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,product,full-ram,no-fuse,17,quest,9.103828801926284e-15,3.9712329602480026e-16,True,,,,,,
+qft,20,product,staged,no-fuse,17,quest,9.103828801926284e-15,3.9712329602480026e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,product,full-ram,no-reorder,17,aer,9.103828801926284e-15,6.59119040238456e-16,True,,,,,,
+qft,20,product,staged,no-reorder,17,aer,9.325873406851315e-15,6.385534258857847e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,product,full-ram,no-reorder,17,quest,9.103828801926284e-15,3.6388774951068096e-16,True,,,,,,
+qft,20,product,staged,no-reorder,17,quest,9.103828801926284e-15,3.6388774951068096e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,qiskit-sv,-,-,-,1.554312234475219e-14,1.1431599852058355e-15,True,,,,,,
+qft,12,entangled,plain,-,12,-,1.4654943925052066e-14,0.0,True,bitwise-equal=True,,,,,
+qft,12,entangled,full-ram,full,9,aer,1.4654943925052066e-14,5.432466766641137e-16,True,,,,,,
+qft,12,entangled,staged,full,9,aer,1.4654943925052066e-14,5.432466766641137e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,full-ram,full,9,quest,1.4654943925052066e-14,4.792656028512076e-16,True,,,,,,
+qft,12,entangled,staged,full,9,quest,1.4654943925052066e-14,4.792656028512076e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,staged,none,9,aer,1.4654943925052066e-14,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,entangled,staged,none,9,quest,1.4654943925052066e-14,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,entangled,full-ram,no-cleanup,9,aer,1.4654943925052066e-14,4.421707594421246e-16,True,,,,,,
+qft,12,entangled,staged,no-cleanup,9,aer,1.4654943925052066e-14,4.506922058531865e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,full-ram,no-cleanup,9,quest,1.4654943925052066e-14,4.753408420810995e-16,True,,,,,,
+qft,12,entangled,staged,no-cleanup,9,quest,1.4654943925052066e-14,4.753408420810995e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,full-ram,no-reorder,9,aer,1.4654943925052066e-14,5.665662582704358e-16,True,,,,,,
+qft,12,entangled,staged,no-reorder,9,aer,1.4654943925052066e-14,5.690026769996882e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,full-ram,no-reorder,9,quest,1.4654943925052066e-14,4.2576741677465964e-16,True,,,,,,
+qft,12,entangled,staged,no-reorder,9,quest,1.4654943925052066e-14,4.2576741677465964e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,full-ram,identity-init,9,aer,1.4654943925052066e-14,5.008486886781411e-16,True,,,,,,
+qft,12,entangled,staged,identity-init,9,aer,1.4654943925052066e-14,4.0087454722018306e-16,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,entangled,full-ram,identity-init,9,quest,1.4654943925052066e-14,3.656841105955452e-16,True,,,,,,
+qft,12,entangled,staged,identity-init,9,quest,1.4654943925052066e-14,3.656841105955452e-16,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,12,entangled,full-ram,no-fuse,9,aer,1.4654943925052066e-14,4.379794728172688e-16,True,,,,,,
+qft,12,entangled,staged,no-fuse,9,aer,1.4654943925052066e-14,4.379794728172688e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,full-ram,no-fuse,9,quest,1.4654943925052066e-14,4.379794728172688e-16,True,,,,,,
+qft,12,entangled,staged,no-fuse,9,quest,1.4654943925052066e-14,4.379794728172688e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,12,entangled,full-ram,full,10,aer,1.4654943925052066e-14,5.364668376922931e-16,True,,,,,,
+qft,12,entangled,staged,full,10,aer,1.509903313490213e-14,5.690026769996882e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,full-ram,full,10,quest,1.4654943925052066e-14,4.0846210681259356e-16,True,,,,,,
+qft,12,entangled,staged,full,10,quest,1.4654943925052066e-14,4.0846210681259356e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,staged,none,10,aer,1.4654943925052066e-14,0.0,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,entangled,staged,none,10,quest,1.4654943925052066e-14,0.0,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,entangled,full-ram,no-cleanup,10,aer,1.4654943925052066e-14,4.421707594421246e-16,True,,,,,,
+qft,12,entangled,staged,no-cleanup,10,aer,1.4654943925052066e-14,4.379794728172688e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,full-ram,no-cleanup,10,quest,1.4654943925052066e-14,4.753408420810995e-16,True,,,,,,
+qft,12,entangled,staged,no-cleanup,10,quest,1.4654943925052066e-14,4.753408420810995e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,full-ram,no-reorder,10,aer,1.4654943925052066e-14,5.665662582704358e-16,True,,,,,,
+qft,12,entangled,staged,no-reorder,10,aer,1.4654943925052066e-14,5.690026769996882e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,full-ram,no-reorder,10,quest,1.4654943925052066e-14,4.0846210681259356e-16,True,,,,,,
+qft,12,entangled,staged,no-reorder,10,quest,1.4654943925052066e-14,4.0846210681259356e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,full-ram,identity-init,10,aer,1.4876988529977098e-14,4.379794728172688e-16,True,,,,,,
+qft,12,entangled,staged,identity-init,10,aer,1.4654943925052066e-14,4.896759369844671e-16,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,entangled,full-ram,identity-init,10,quest,1.4654943925052066e-14,4.858945990287228e-16,True,,,,,,
+qft,12,entangled,staged,identity-init,10,quest,1.4654943925052066e-14,4.858945990287228e-16,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,12,entangled,full-ram,no-fuse,10,aer,1.4654943925052066e-14,4.858945990287228e-16,True,,,,,,
+qft,12,entangled,staged,no-fuse,10,aer,1.4654943925052066e-14,4.858945990287228e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,full-ram,no-fuse,10,quest,1.4654943925052066e-14,4.858945990287228e-16,True,,,,,,
+qft,12,entangled,staged,no-fuse,10,quest,1.4654943925052066e-14,4.858945990287228e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,12,entangled,full-ram,full,11,aer,1.4654943925052066e-14,5.665662582704358e-16,True,,,,,,
+qft,12,entangled,staged,full,11,aer,1.4654943925052066e-14,5.690026769996882e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,entangled,full-ram,full,11,quest,1.4654943925052066e-14,4.294742073939104e-16,True,,,,,,
+qft,12,entangled,staged,full,11,quest,1.4654943925052066e-14,4.294742073939104e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,entangled,staged,none,11,aer,1.4654943925052066e-14,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,entangled,staged,none,11,quest,1.4654943925052066e-14,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,entangled,full-ram,no-cleanup,11,aer,1.4654943925052066e-14,4.294742073939104e-16,True,,,,,,
+qft,12,entangled,staged,no-cleanup,11,aer,1.4654943925052066e-14,4.943619378876488e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,entangled,full-ram,no-cleanup,11,quest,1.4654943925052066e-14,4.787842915544431e-16,True,,,,,,
+qft,12,entangled,staged,no-cleanup,11,quest,1.4654943925052066e-14,4.787842915544431e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,entangled,full-ram,no-reorder,11,aer,1.4654943925052066e-14,5.665662582704358e-16,True,,,,,,
+qft,12,entangled,staged,no-reorder,11,aer,1.4654943925052066e-14,5.690026769996882e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,entangled,full-ram,no-reorder,11,quest,1.4654943925052066e-14,4.294742073939104e-16,True,,,,,,
+qft,12,entangled,staged,no-reorder,11,quest,1.4654943925052066e-14,4.294742073939104e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,entangled,full-ram,identity-init,11,aer,1.4654943925052066e-14,5.665662582704358e-16,True,,,,,,
+qft,12,entangled,staged,identity-init,11,aer,1.4654943925052066e-14,5.690026769996882e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,entangled,full-ram,identity-init,11,quest,1.4654943925052066e-14,4.294742073939104e-16,True,,,,,,
+qft,12,entangled,staged,identity-init,11,quest,1.4654943925052066e-14,4.294742073939104e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,12,entangled,full-ram,no-fuse,11,aer,1.4654943925052066e-14,4.625578774459343e-16,True,,,,,,
+qft,12,entangled,staged,no-fuse,11,aer,1.4654943925052066e-14,4.625578774459343e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,12,entangled,full-ram,no-fuse,11,quest,1.4654943925052066e-14,4.625578774459343e-16,True,,,,,,
+qft,12,entangled,staged,no-fuse,11,quest,1.4654943925052066e-14,4.625578774459343e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,qiskit-sv,-,-,-,2.6201263381153694e-14,1.4270025335320167e-15,True,,,,,,
+qft,16,entangled,plain,-,16,-,2.5091040356528538e-14,0.0,True,bitwise-equal=True,,,,,
+qft,16,entangled,full-ram,full,9,aer,2.5091040356528538e-14,6.043149824771947e-16,True,,,,,,
+qft,16,entangled,staged,full,9,aer,2.5091040356528538e-14,5.643150126449511e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,full-ram,full,9,quest,2.5091040356528538e-14,7.10937473830318e-16,True,,,,,,
+qft,16,entangled,staged,full,9,quest,2.5091040356528538e-14,7.10937473830318e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,staged,none,9,aer,2.5091040356528538e-14,0.0,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,entangled,staged,none,9,quest,2.5091040356528538e-14,0.0,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,entangled,full-ram,no-cleanup,9,aer,2.5091040356528538e-14,5.099215408364755e-16,True,,,,,,
+qft,16,entangled,staged,no-cleanup,9,aer,2.531308496145357e-14,5.325177540543028e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,full-ram,no-cleanup,9,quest,2.5091040356528538e-14,4.864641770306166e-16,True,,,,,,
+qft,16,entangled,staged,no-cleanup,9,quest,2.5091040356528538e-14,4.864641770306166e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,full-ram,no-reorder,9,aer,2.531308496145357e-14,6.921979027972366e-16,True,,,,,,
+qft,16,entangled,staged,no-reorder,9,aer,2.531308496145357e-14,6.491816957875195e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,full-ram,no-reorder,9,quest,2.5091040356528538e-14,6.57565792972043e-16,True,,,,,,
+qft,16,entangled,staged,no-reorder,9,quest,2.5091040356528538e-14,6.57565792972043e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,full-ram,identity-init,9,aer,2.5091040356528538e-14,5.067335177402255e-16,True,,,,,,
+qft,16,entangled,staged,identity-init,9,aer,2.5091040356528538e-14,5.309724792226337e-16,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,entangled,full-ram,identity-init,9,quest,2.5091040356528538e-14,4.357777311705295e-16,True,,,,,,
+qft,16,entangled,staged,identity-init,9,quest,2.5091040356528538e-14,4.357777311705295e-16,True,stages=8 trans=8 (half 0) bytes == pred,True,8,8,0,16.0
+qft,16,entangled,full-ram,no-fuse,9,aer,2.5091040356528538e-14,4.618168611680442e-16,True,,,,,,
+qft,16,entangled,staged,no-fuse,9,aer,2.5091040356528538e-14,4.618168611680442e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,full-ram,no-fuse,9,quest,2.5091040356528538e-14,4.618168611680442e-16,True,,,,,,
+qft,16,entangled,staged,no-fuse,9,quest,2.5091040356528538e-14,4.618168611680442e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+qft,16,entangled,full-ram,full,12,aer,2.5091040356528538e-14,7.026704779331128e-16,True,,,,,,
+qft,16,entangled,staged,full,12,aer,2.5091040356528538e-14,5.643150126449511e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,full-ram,full,12,quest,2.5091040356528538e-14,6.043149824771947e-16,True,,,,,,
+qft,16,entangled,staged,full,12,quest,2.5091040356528538e-14,6.043149824771947e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,staged,none,12,aer,2.5091040356528538e-14,0.0,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,entangled,staged,none,12,quest,2.5091040356528538e-14,0.0,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,entangled,full-ram,no-cleanup,12,aer,2.5091040356528538e-14,5.247458765221454e-16,True,,,,,,
+qft,16,entangled,staged,no-cleanup,12,aer,2.531308496145357e-14,5.405157522562406e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,full-ram,no-cleanup,12,quest,2.5091040356528538e-14,4.586428245102428e-16,True,,,,,,
+qft,16,entangled,staged,no-cleanup,12,quest,2.5091040356528538e-14,4.586428245102428e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,full-ram,no-reorder,12,aer,2.531308496145357e-14,6.54538966818017e-16,True,,,,,,
+qft,16,entangled,staged,no-reorder,12,aer,2.531308496145357e-14,6.491816957875195e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,full-ram,no-reorder,12,quest,2.5091040356528538e-14,5.745761260563796e-16,True,,,,,,
+qft,16,entangled,staged,no-reorder,12,quest,2.5091040356528538e-14,5.745761260563796e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,full-ram,identity-init,12,aer,2.531308496145357e-14,5.546376291344053e-16,True,,,,,,
+qft,16,entangled,staged,identity-init,12,aer,2.5091040356528538e-14,5.624107960227548e-16,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,entangled,full-ram,identity-init,12,quest,2.5091040356528538e-14,4.618168611680442e-16,True,,,,,,
+qft,16,entangled,staged,identity-init,12,quest,2.5091040356528538e-14,4.618168611680442e-16,True,stages=5 trans=5 (half 0) bytes == pred,True,5,5,0,10.0
+qft,16,entangled,full-ram,no-fuse,12,aer,2.5091040356528538e-14,5.099215408364755e-16,True,,,,,,
+qft,16,entangled,staged,no-fuse,12,aer,2.5091040356528538e-14,5.099215408364755e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,full-ram,no-fuse,12,quest,2.5091040356528538e-14,5.099215408364755e-16,True,,,,,,
+qft,16,entangled,staged,no-fuse,12,quest,2.5091040356528538e-14,5.099215408364755e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+qft,16,entangled,full-ram,full,15,aer,2.531308496145357e-14,7.026704779331128e-16,True,,,,,,
+qft,16,entangled,staged,full,15,aer,2.531308496145357e-14,6.043149824771947e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,full-ram,full,15,quest,2.5091040356528538e-14,5.5122007363177085e-16,True,,,,,,
+qft,16,entangled,staged,full,15,quest,2.5091040356528538e-14,5.5122007363177085e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,staged,none,15,aer,2.5091040356528538e-14,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,entangled,staged,none,15,quest,2.5091040356528538e-14,0.0,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,entangled,full-ram,no-cleanup,15,aer,2.531308496145357e-14,5.411909751956536e-16,True,,,,,,
+qft,16,entangled,staged,no-cleanup,15,aer,2.531308496145357e-14,5.332031053727386e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,full-ram,no-cleanup,15,quest,2.5091040356528538e-14,4.98330900779352e-16,True,,,,,,
+qft,16,entangled,staged,no-cleanup,15,quest,2.5091040356528538e-14,4.98330900779352e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,full-ram,no-reorder,15,aer,2.531308496145357e-14,7.026704779331128e-16,True,,,,,,
+qft,16,entangled,staged,no-reorder,15,aer,2.531308496145357e-14,6.043149824771947e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,full-ram,no-reorder,15,quest,2.5091040356528538e-14,5.5122007363177085e-16,True,,,,,,
+qft,16,entangled,staged,no-reorder,15,quest,2.5091040356528538e-14,5.5122007363177085e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,full-ram,identity-init,15,aer,2.531308496145357e-14,7.026704779331128e-16,True,,,,,,
+qft,16,entangled,staged,identity-init,15,aer,2.531308496145357e-14,6.043149824771947e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,entangled,full-ram,identity-init,15,quest,2.5091040356528538e-14,5.5122007363177085e-16,True,,,,,,
+qft,16,entangled,staged,identity-init,15,quest,2.5091040356528538e-14,5.5122007363177085e-16,True,stages=2 trans=2 (half 0) bytes == pred,True,2,2,0,4.0
+qft,16,entangled,full-ram,no-fuse,15,aer,2.5091040356528538e-14,4.955751327359073e-16,True,,,,,,
+qft,16,entangled,staged,no-fuse,15,aer,2.5091040356528538e-14,4.955751327359073e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,16,entangled,full-ram,no-fuse,15,quest,2.5091040356528538e-14,4.955751327359073e-16,True,,,,,,
+qft,16,entangled,staged,no-fuse,15,quest,2.5091040356528538e-14,4.955751327359073e-16,True,stages=2 trans=1 (half 0) bytes == pred,True,2,1,0,3.0
+qft,20,entangled,plain,-,20,-,3.730349362740526e-14,0.0,True,bitwise-equal=True,,,,,
+qft,20,entangled,full-ram,full,14,aer,3.774758283725532e-14,6.342750863067061e-16,True,,,,,,
+qft,20,entangled,staged,full,14,aer,3.774758283725532e-14,7.302353998712798e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,entangled,full-ram,full,14,quest,3.730349362740526e-14,4.811601348752132e-16,True,,,,,,
+qft,20,entangled,staged,full,14,quest,3.730349362740526e-14,4.811601348752132e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,entangled,staged,none,14,aer,3.730349362740526e-14,0.0,True,stages=7 trans=7 (half 0) bytes == pred,True,7,7,0,14.0
+qft,20,entangled,staged,none,14,quest,3.730349362740526e-14,0.0,True,stages=7 trans=7 (half 0) bytes == pred,True,7,7,0,14.0
+qft,20,entangled,full-ram,no-fuse,14,aer,3.730349362740526e-14,5.282757738508618e-16,True,,,,,,
+qft,20,entangled,staged,no-fuse,14,aer,3.730349362740526e-14,5.282757738508618e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,entangled,full-ram,no-fuse,14,quest,3.730349362740526e-14,5.282757738508618e-16,True,,,,,,
+qft,20,entangled,staged,no-fuse,14,quest,3.730349362740526e-14,5.282757738508618e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,entangled,full-ram,no-reorder,14,aer,3.774758283725532e-14,8.413256670554033e-16,True,,,,,,
+qft,20,entangled,staged,no-reorder,14,aer,3.774758283725532e-14,7.302353998712798e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,entangled,full-ram,no-reorder,14,quest,3.730349362740526e-14,4.894692531108006e-16,True,,,,,,
+qft,20,entangled,staged,no-reorder,14,quest,3.730349362740526e-14,4.894692531108006e-16,True,stages=7 trans=6 (half 0) bytes == pred,True,7,6,0,13.0
+qft,20,entangled,full-ram,full,17,aer,3.774758283725532e-14,7.443910593912301e-16,True,,,,,,
+qft,20,entangled,staged,full,17,aer,3.774758283725532e-14,6.342750863067061e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,entangled,full-ram,full,17,quest,3.730349362740526e-14,5.362972904309131e-16,True,,,,,,
+qft,20,entangled,staged,full,17,quest,3.730349362740526e-14,5.362972904309131e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,entangled,staged,none,17,aer,3.730349362740526e-14,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,20,entangled,staged,none,17,quest,3.730349362740526e-14,0.0,True,stages=4 trans=4 (half 0) bytes == pred,True,4,4,0,8.0
+qft,20,entangled,full-ram,no-fuse,17,aer,3.730349362740526e-14,4.928499393401097e-16,True,,,,,,
+qft,20,entangled,staged,no-fuse,17,aer,3.730349362740526e-14,4.928499393401097e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,entangled,full-ram,no-fuse,17,quest,3.730349362740526e-14,4.928499393401097e-16,True,,,,,,
+qft,20,entangled,staged,no-fuse,17,quest,3.730349362740526e-14,4.928499393401097e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,entangled,full-ram,no-reorder,17,aer,3.774758283725532e-14,7.443910593912301e-16,True,,,,,,
+qft,20,entangled,staged,no-reorder,17,aer,3.774758283725532e-14,7.18446071917401e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,20,entangled,full-ram,no-reorder,17,quest,3.730349362740526e-14,6.160624241751371e-16,True,,,,,,
+qft,20,entangled,staged,no-reorder,17,quest,3.730349362740526e-14,6.160624241751371e-16,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+qft,24,product,plain,-,24,-,8.881784197001252e-15,0.0,True,bitwise-equal=True,,,,,
+qft,24,product,staged,full,19,quest,8.881784197001252e-15,4.0371952165584825e-16,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+qft,24,product,staged,none,19,quest,8.881784197001252e-15,0.0,True,stages=6 trans=6 (half 0) bytes == pred,True,6,6,0,12.0
+qft,24,product,staged,full,22,quest,8.881784197001252e-15,4.157286672213454e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+qft,24,product,staged,none,22,quest,8.881784197001252e-15,0.0,True,stages=3 trans=3 (half 0) bytes == pred,True,3,3,0,6.0
+qft,24,entangled,plain,-,24,-,5.3290705182007514e-14,0.0,True,bitwise-equal=True,,,,,
+qft,24,entangled,full-ram,full,19,quest,5.3512749786932545e-14,5.544865517413535e-16,True,,,,,,
+qft,24,entangled,staged,full,19,quest,5.3512749786932545e-14,5.544865517413535e-16,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,product,qiskit-sv,-,-,-,1.7541523789077473e-14,7.005698037732939e-16,True,,,,,,
+rqc,12,product,plain,-,12,-,1.6431300764452317e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,12,product,full-ram,full,9,aer,1.4432899320127035e-14,1.382548793391751e-15,True,,,,,,
+rqc,12,product,staged,full,9,aer,1.4432899320127035e-14,1.407647830861597e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,full-ram,full,9,quest,1.4210854715202004e-14,1.4636025216325083e-15,True,,,,,,
+rqc,12,product,staged,full,9,quest,1.4654943925052066e-14,1.5698668936716702e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,staged,none,9,aer,1.4432899320127035e-14,1.5137581320776783e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.5
+rqc,12,product,staged,none,9,quest,1.4432899320127035e-14,1.5137581320776783e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.5
+rqc,12,product,full-ram,no-cleanup,9,aer,1.687538997430238e-14,6.26043451715672e-16,True,,,,,,
+rqc,12,product,staged,no-cleanup,9,aer,1.687538997430238e-14,5.781501618360582e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,full-ram,no-cleanup,9,quest,1.687538997430238e-14,7.008913030281894e-16,True,,,,,,
+rqc,12,product,staged,no-cleanup,9,quest,1.709743457922741e-14,7.690277006264891e-16,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,full-ram,no-reorder,9,aer,1.4654943925052066e-14,1.3231709037419578e-15,True,,,,,,
+rqc,12,product,staged,no-reorder,9,aer,1.4432899320127035e-14,1.5457365421171338e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,full-ram,no-reorder,9,quest,1.4432899320127035e-14,1.5942780223951964e-15,True,,,,,,
+rqc,12,product,staged,no-reorder,9,quest,1.4654943925052066e-14,1.7982758237691148e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,full-ram,identity-init,9,aer,1.4432899320127035e-14,1.3216133153224216e-15,True,,,,,,
+rqc,12,product,staged,identity-init,9,aer,1.4432899320127035e-14,1.382548793391751e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.0
+rqc,12,product,full-ram,identity-init,9,quest,1.4432899320127035e-14,1.2581383928980169e-15,True,,,,,,
+rqc,12,product,staged,identity-init,9,quest,1.4654943925052066e-14,1.4983722745445144e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.0
+rqc,12,product,full-ram,no-fuse,9,aer,1.3766765505351941e-14,2.054865543917965e-15,True,,,,,,
+rqc,12,product,staged,no-fuse,9,aer,1.3322676295501878e-14,2.0839787301652177e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,full-ram,no-fuse,9,quest,1.3766765505351941e-14,2.054865543917965e-15,True,,,,,,
+rqc,12,product,staged,no-fuse,9,quest,1.3322676295501878e-14,2.0839787301652177e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,product,full-ram,full,10,aer,1.4210854715202004e-14,1.3405690768538965e-15,True,,,,,,
+rqc,12,product,staged,full,10,aer,1.4432899320127035e-14,1.3884952672573766e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,full-ram,full,10,quest,1.4210854715202004e-14,1.6736935157951992e-15,True,,,,,,
+rqc,12,product,staged,full,10,quest,1.4432899320127035e-14,1.2788415276723243e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,staged,none,10,aer,1.4432899320127035e-14,1.5137581320776783e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,product,staged,none,10,quest,1.4432899320127035e-14,1.5137581320776783e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,product,full-ram,no-cleanup,10,aer,1.709743457922741e-14,6.854770519960243e-16,True,,,,,,
+rqc,12,product,staged,no-cleanup,10,aer,1.687538997430238e-14,7.076545261294946e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,full-ram,no-cleanup,10,quest,1.6653345369377348e-14,6.875865777448575e-16,True,,,,,,
+rqc,12,product,staged,no-cleanup,10,quest,1.687538997430238e-14,6.946183934060533e-16,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,full-ram,no-reorder,10,aer,1.4876988529977098e-14,1.2262186282234145e-15,True,,,,,,
+rqc,12,product,staged,no-reorder,10,aer,1.4654943925052066e-14,1.2283165230476409e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,full-ram,no-reorder,10,quest,1.4210854715202004e-14,1.3884952672573766e-15,True,,,,,,
+rqc,12,product,staged,no-reorder,10,quest,1.4432899320127035e-14,1.4636025216325083e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,full-ram,identity-init,10,aer,1.4432899320127035e-14,1.2658909000087609e-15,True,,,,,,
+rqc,12,product,staged,identity-init,10,aer,1.4210854715202004e-14,1.5246047240532854e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,product,full-ram,identity-init,10,quest,1.4432899320127035e-14,1.3888660765221678e-15,True,,,,,,
+rqc,12,product,staged,identity-init,10,quest,1.4210854715202004e-14,1.7269937280643221e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,product,full-ram,no-fuse,10,aer,1.3766765505351941e-14,1.8625750727046334e-15,True,,,,,,
+rqc,12,product,staged,no-fuse,10,aer,1.354472090042691e-14,1.9449209111987186e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,full-ram,no-fuse,10,quest,1.3766765505351941e-14,1.8625750727046334e-15,True,,,,,,
+rqc,12,product,staged,no-fuse,10,quest,1.354472090042691e-14,1.9449209111987186e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,product,full-ram,full,11,aer,1.4432899320127035e-14,1.2110065056621426e-15,True,,,,,,
+rqc,12,product,staged,full,11,aer,1.4432899320127035e-14,1.4297882941624976e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,full,11,quest,1.4432899320127035e-14,1.2581383928980169e-15,True,,,,,,
+rqc,12,product,staged,full,11,quest,1.4210854715202004e-14,1.4523004025182752e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,staged,none,11,aer,1.4432899320127035e-14,1.5137581320776783e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,staged,none,11,quest,1.4432899320127035e-14,1.5137581320776783e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,no-cleanup,11,aer,1.6653345369377348e-14,6.490126108483416e-16,True,,,,,,
+rqc,12,product,staged,no-cleanup,11,aer,1.6653345369377348e-14,6.60270703786176e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,no-cleanup,11,quest,1.6431300764452317e-14,6.700924522965025e-16,True,,,,,,
+rqc,12,product,staged,no-cleanup,11,quest,1.6653345369377348e-14,7.206334797069863e-16,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,no-reorder,11,aer,1.4654943925052066e-14,1.34363850062451e-15,True,,,,,,
+rqc,12,product,staged,no-reorder,11,aer,1.4654943925052066e-14,1.407647830861597e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,no-reorder,11,quest,1.4432899320127035e-14,1.382548793391751e-15,True,,,,,,
+rqc,12,product,staged,no-reorder,11,quest,1.4654943925052066e-14,1.442338400741046e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,identity-init,11,aer,1.4432899320127035e-14,1.2110065056621426e-15,True,,,,,,
+rqc,12,product,staged,identity-init,11,aer,1.4432899320127035e-14,1.4297882941624976e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,identity-init,11,quest,1.4432899320127035e-14,1.2581383928980169e-15,True,,,,,,
+rqc,12,product,staged,identity-init,11,quest,1.4210854715202004e-14,1.4523004025182752e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,no-fuse,11,aer,1.3766765505351941e-14,1.6736935157951992e-15,True,,,,,,
+rqc,12,product,staged,no-fuse,11,aer,1.3100631690576847e-14,2.238202751835053e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,product,full-ram,no-fuse,11,quest,1.3766765505351941e-14,1.6736935157951992e-15,True,,,,,,
+rqc,12,product,staged,no-fuse,11,quest,1.3100631690576847e-14,2.238202751835053e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,16,product,qiskit-sv,-,-,-,2.6423307986078726e-14,1.725455753081447e-15,True,,,,,,
+rqc,16,product,plain,-,16,-,2.4202861936828413e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,16,product,full-ram,full,9,aer,1.9539925233402755e-14,3.4866029459291233e-15,True,,,,,,
+rqc,16,product,staged,full,9,aer,1.9317880628477724e-14,3.779039806514664e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,product,full-ram,full,9,quest,1.9317880628477724e-14,3.434638742982083e-15,True,,,,,,
+rqc,16,product,staged,full,9,quest,1.9317880628477724e-14,3.177743936473884e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,product,staged,none,9,aer,2.2648549702353193e-14,1.5334934641652536e-15,True,stages=30 trans=29 (half 2) bytes == pred,True,30,29,2,57.5
+rqc,16,product,staged,none,9,quest,2.2648549702353193e-14,1.5334934641652536e-15,True,stages=30 trans=29 (half 2) bytes == pred,True,30,29,2,57.5
+rqc,16,product,full-ram,no-cleanup,9,aer,2.6423307986078726e-14,2.07213632915049e-15,True,,,,,,
+rqc,16,product,staged,no-cleanup,9,aer,2.6423307986078726e-14,1.7681198027151465e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,product,full-ram,no-cleanup,9,quest,2.6423307986078726e-14,1.8401921569983042e-15,True,,,,,,
+rqc,16,product,staged,no-cleanup,9,quest,2.6423307986078726e-14,1.7976034290840935e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,product,full-ram,no-reorder,9,aer,1.9095836023552692e-14,3.373685621163558e-15,True,,,,,,
+rqc,16,product,staged,no-reorder,9,aer,1.9317880628477724e-14,3.24920153320906e-15,True,stages=29 trans=28 (half 3) bytes == pred,True,29,28,3,54.5
+rqc,16,product,full-ram,no-reorder,9,quest,1.887379141862766e-14,3.5362396054302926e-15,True,,,,,,
+rqc,16,product,staged,no-reorder,9,quest,1.865174681370263e-14,3.76142865138116e-15,True,stages=29 trans=28 (half 3) bytes == pred,True,29,28,3,54.5
+rqc,16,product,full-ram,identity-init,9,aer,1.887379141862766e-14,3.969697893026694e-15,True,,,,,,
+rqc,16,product,staged,identity-init,9,aer,1.887379141862766e-14,3.953636071234585e-15,True,stages=26 trans=25 (half 1) bytes == pred,True,26,25,1,50.5
+rqc,16,product,full-ram,identity-init,9,quest,1.9095836023552692e-14,3.373685621163558e-15,True,,,,,,
+rqc,16,product,staged,identity-init,9,quest,1.9317880628477724e-14,3.128609651738321e-15,True,stages=26 trans=25 (half 1) bytes == pred,True,26,25,1,50.5
+rqc,16,product,full-ram,no-fuse,9,aer,1.9317880628477724e-14,3.5087503742764063e-15,True,,,,,,
+rqc,16,product,staged,no-fuse,9,aer,1.887379141862766e-14,3.928363990782969e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,product,full-ram,no-fuse,9,quest,1.9317880628477724e-14,3.5087503742764063e-15,True,,,,,,
+rqc,16,product,staged,no-fuse,9,quest,1.887379141862766e-14,3.928363990782969e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,product,full-ram,full,12,aer,1.9095836023552692e-14,3.229558394777029e-15,True,,,,,,
+rqc,16,product,staged,full,12,aer,1.9317880628477724e-14,3.434638742982083e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,product,full-ram,full,12,quest,1.9317880628477724e-14,3.343206088338083e-15,True,,,,,,
+rqc,16,product,staged,full,12,quest,1.9539925233402755e-14,3.434638742982083e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,product,staged,none,12,aer,2.2648549702353193e-14,1.5334934641652536e-15,True,stages=15 trans=14 (half 1) bytes == pred,True,15,14,1,28.5
+rqc,16,product,staged,none,12,quest,2.2648549702353193e-14,1.5334934641652536e-15,True,stages=15 trans=14 (half 1) bytes == pred,True,15,14,1,28.5
+rqc,16,product,full-ram,no-cleanup,12,aer,2.6423307986078726e-14,1.6432262927210313e-15,True,,,,,,
+rqc,16,product,staged,no-cleanup,12,aer,2.5979218776228663e-14,1.785248619938166e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,product,full-ram,no-cleanup,12,quest,2.6423307986078726e-14,1.7914366753036535e-15,True,,,,,,
+rqc,16,product,staged,no-cleanup,12,quest,2.6423307986078726e-14,1.7413166135335489e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,product,full-ram,no-reorder,12,aer,1.9317880628477724e-14,3.619747804208827e-15,True,,,,,,
+rqc,16,product,staged,no-reorder,12,aer,1.9095836023552692e-14,3.5362396054302926e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,product,full-ram,no-reorder,12,quest,1.9317880628477724e-14,3.599052411581334e-15,True,,,,,,
+rqc,16,product,staged,no-reorder,12,quest,1.887379141862766e-14,3.5016468345712823e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,product,full-ram,identity-init,12,aer,1.9095836023552692e-14,3.5016468345712823e-15,True,,,,,,
+rqc,16,product,staged,identity-init,12,aer,1.9095836023552692e-14,3.824883305889808e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,product,full-ram,identity-init,12,quest,1.9095836023552692e-14,3.434638742982083e-15,True,,,,,,
+rqc,16,product,staged,identity-init,12,quest,1.9095836023552692e-14,3.555744660189067e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,product,full-ram,no-fuse,12,aer,1.9761969838327786e-14,3.64791747267116e-15,True,,,,,,
+rqc,16,product,staged,no-fuse,12,aer,1.887379141862766e-14,3.81329272376866e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,product,full-ram,no-fuse,12,quest,1.9761969838327786e-14,3.64791747267116e-15,True,,,,,,
+rqc,16,product,staged,no-fuse,12,quest,1.887379141862766e-14,3.81329272376866e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,product,full-ram,full,15,aer,1.9317880628477724e-14,3.128609651738321e-15,True,,,,,,
+rqc,16,product,staged,full,15,aer,1.9095836023552692e-14,3.4128210310574936e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,full,15,quest,1.9317880628477724e-14,2.994876870185236e-15,True,,,,,,
+rqc,16,product,staged,full,15,quest,1.9317880628477724e-14,3.2931802333948538e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,staged,none,15,aer,2.2648549702353193e-14,1.5334934641652536e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,staged,none,15,quest,2.2648549702353193e-14,1.5334934641652536e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,no-cleanup,15,aer,2.6867397195928788e-14,1.995968635459713e-15,True,,,,,,
+rqc,16,product,staged,no-cleanup,15,aer,2.708944180085382e-14,1.995968635459713e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,no-cleanup,15,quest,2.6867397195928788e-14,1.9343769271273605e-15,True,,,,,,
+rqc,16,product,staged,no-cleanup,15,quest,2.6867397195928788e-14,1.9638298336682796e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,no-reorder,15,aer,1.887379141862766e-14,3.883029747242502e-15,True,,,,,,
+rqc,16,product,staged,no-reorder,15,aer,1.887379141862766e-14,4.025753230911725e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,no-reorder,15,quest,1.887379141862766e-14,3.4826332270670977e-15,True,,,,,,
+rqc,16,product,staged,no-reorder,15,quest,1.887379141862766e-14,3.622803733671825e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,identity-init,15,aer,1.887379141862766e-14,3.719267958204512e-15,True,,,,,,
+rqc,16,product,staged,identity-init,15,aer,1.887379141862766e-14,3.24920153320906e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,identity-init,15,quest,1.9095836023552692e-14,3.2704189555555985e-15,True,,,,,,
+rqc,16,product,staged,identity-init,15,quest,1.9095836023552692e-14,3.2704189555555985e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,no-fuse,15,aer,1.9317880628477724e-14,3.576690648242907e-15,True,,,,,,
+rqc,16,product,staged,no-fuse,15,aer,1.84297022087776e-14,3.740777514502555e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,product,full-ram,no-fuse,15,quest,1.9317880628477724e-14,3.576690648242907e-15,True,,,,,,
+rqc,16,product,staged,no-fuse,15,quest,1.84297022087776e-14,3.740777514502555e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,20,product,plain,-,20,-,4.04121180963557e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,20,product,full-ram,full,14,aer,3.175237850427948e-14,5.332680983714964e-15,True,,,,,,
+rqc,20,product,staged,full,14,aer,3.175237850427948e-14,5.3103953110939116e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,product,full-ram,full,14,quest,3.175237850427948e-14,5.580123827086584e-15,True,,,,,,
+rqc,20,product,staged,full,14,quest,3.175237850427948e-14,5.5042002372691755e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,product,staged,none,14,aer,3.774758283725532e-14,2.1780179704813888e-15,True,stages=24 trans=23 (half 0) bytes == pred,True,24,23,0,47.0
+rqc,20,product,staged,none,14,quest,3.774758283725532e-14,2.1780179704813888e-15,True,stages=24 trans=23 (half 0) bytes == pred,True,24,23,0,47.0
+rqc,20,product,full-ram,no-fuse,14,aer,3.2862601528904634e-14,4.875110783611504e-15,True,,,,,,
+rqc,20,product,staged,no-fuse,14,aer,3.1530333899354446e-14,5.3563643614542755e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,product,full-ram,no-fuse,14,quest,3.2862601528904634e-14,4.875110783611504e-15,True,,,,,,
+rqc,20,product,staged,no-fuse,14,quest,3.1530333899354446e-14,5.3563643614542755e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,product,full-ram,no-reorder,14,aer,3.26405569239796e-14,5.7751448358009834e-15,True,,,,,,
+rqc,20,product,staged,no-reorder,14,aer,3.26405569239796e-14,5.538072558433304e-15,True,stages=23 trans=22 (half 2) bytes == pred,True,23,22,2,44.0
+rqc,20,product,full-ram,no-reorder,14,quest,3.3084646133829665e-14,5.40721706229566e-15,True,,,,,,
+rqc,20,product,staged,no-reorder,14,quest,3.2862601528904634e-14,5.538072558433304e-15,True,stages=23 trans=22 (half 2) bytes == pred,True,23,22,2,44.0
+rqc,20,product,full-ram,full,17,aer,3.2862601528904634e-14,5.0050688192005906e-15,True,,,,,,
+rqc,20,product,staged,full,17,aer,3.3084646133829665e-14,5.319835258496661e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,product,full-ram,full,17,quest,3.3084646133829665e-14,5.273331556998174e-15,True,,,,,,
+rqc,20,product,staged,full,17,quest,3.3084646133829665e-14,5.076554032674498e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,product,staged,none,17,aer,3.774758283725532e-14,2.1780179704813888e-15,True,stages=12 trans=11 (half 0) bytes == pred,True,12,11,0,23.0
+rqc,20,product,staged,none,17,quest,3.774758283725532e-14,2.1780179704813888e-15,True,stages=12 trans=11 (half 0) bytes == pred,True,12,11,0,23.0
+rqc,20,product,full-ram,no-fuse,17,aer,3.2862601528904634e-14,4.633090147603747e-15,True,,,,,,
+rqc,20,product,staged,no-fuse,17,aer,3.1308289294429414e-14,5.245361877172178e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,product,full-ram,no-fuse,17,quest,3.2862601528904634e-14,4.633090147603747e-15,True,,,,,,
+rqc,20,product,staged,no-fuse,17,quest,3.1308289294429414e-14,5.245361877172178e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,product,full-ram,no-reorder,17,aer,3.175237850427948e-14,5.391377118892501e-15,True,,,,,,
+rqc,20,product,staged,no-reorder,17,aer,3.175237850427948e-14,5.391377118892501e-15,True,stages=11 trans=10 (half 0) bytes == pred,True,11,10,0,21.0
+rqc,20,product,full-ram,no-reorder,17,quest,3.3084646133829665e-14,5.2739802497600756e-15,True,,,,,,
+rqc,20,product,staged,no-reorder,17,quest,3.3084646133829665e-14,5.2739802497600756e-15,True,stages=11 trans=10 (half 0) bytes == pred,True,11,10,0,21.0
+rqc,12,entangled,qiskit-sv,-,-,-,2.7755575615628914e-14,2.0885024656450144e-15,True,,,,,,
+rqc,12,entangled,plain,-,12,-,2.6423307986078726e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,12,entangled,full-ram,full,9,aer,2.398081733190338e-14,1.7524702620338096e-15,True,,,,,,
+rqc,12,entangled,staged,full,9,aer,2.4424906541753444e-14,1.7524702620338096e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,full-ram,full,9,quest,2.4424906541753444e-14,1.9203351862872084e-15,True,,,,,,
+rqc,12,entangled,staged,full,9,quest,2.4646951146678475e-14,1.8670877945153733e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,staged,none,9,aer,2.4868995751603507e-14,1.4971380674747354e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.5
+rqc,12,entangled,staged,none,9,quest,2.4868995751603507e-14,1.4971380674747354e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.5
+rqc,12,entangled,full-ram,no-cleanup,9,aer,2.731148640577885e-14,1.473865074409034e-15,True,,,,,,
+rqc,12,entangled,staged,no-cleanup,9,aer,2.708944180085382e-14,1.4266851402280697e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,full-ram,no-cleanup,9,quest,2.708944180085382e-14,1.6245002838773551e-15,True,,,,,,
+rqc,12,entangled,staged,no-cleanup,9,quest,2.708944180085382e-14,1.7785792644707086e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,full-ram,no-reorder,9,aer,2.4424906541753444e-14,1.6858564797767845e-15,True,,,,,,
+rqc,12,entangled,staged,no-reorder,9,aer,2.4202861936828413e-14,1.9968254342687948e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,full-ram,no-reorder,9,quest,2.4424906541753444e-14,1.760670916377958e-15,True,,,,,,
+rqc,12,entangled,staged,no-reorder,9,quest,2.4424906541753444e-14,1.8217899178893967e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,full-ram,identity-init,9,aer,2.4424906541753444e-14,1.7524702620338096e-15,True,,,,,,
+rqc,12,entangled,staged,identity-init,9,aer,2.4424906541753444e-14,1.7769586907724946e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.0
+rqc,12,entangled,full-ram,identity-init,9,quest,2.4646951146678475e-14,1.6227258428410938e-15,True,,,,,,
+rqc,12,entangled,staged,identity-init,9,quest,2.4646951146678475e-14,1.8670877945153733e-15,True,stages=10 trans=9 (half 1) bytes == pred,True,10,9,1,18.0
+rqc,12,entangled,full-ram,no-fuse,9,aer,2.353672812205332e-14,2.338407303553665e-15,True,,,,,,
+rqc,12,entangled,staged,no-fuse,9,aer,2.3092638912203256e-14,2.430238995572582e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,full-ram,no-fuse,9,quest,2.353672812205332e-14,2.338407303553665e-15,True,,,,,,
+rqc,12,entangled,staged,no-fuse,9,quest,2.3092638912203256e-14,2.430238995572582e-15,True,stages=8 trans=7 (half 0) bytes == pred,True,8,7,0,15.0
+rqc,12,entangled,full-ram,full,10,aer,2.4424906541753444e-14,1.86090536762491e-15,True,,,,,,
+rqc,12,entangled,staged,full,10,aer,2.4424906541753444e-14,1.8106861754237163e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,full-ram,full,10,quest,2.4424906541753444e-14,1.8531483294083212e-15,True,,,,,,
+rqc,12,entangled,staged,full,10,quest,2.4424906541753444e-14,1.94567248520359e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,staged,none,10,aer,2.4868995751603507e-14,1.4971380674747354e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,entangled,staged,none,10,quest,2.4868995751603507e-14,1.4971380674747354e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,entangled,full-ram,no-cleanup,10,aer,2.731148640577885e-14,1.3919325764425515e-15,True,,,,,,
+rqc,12,entangled,staged,no-cleanup,10,aer,2.708944180085382e-14,1.4581433973435494e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,full-ram,no-cleanup,10,quest,2.6867397195928788e-14,1.4581433973435494e-15,True,,,,,,
+rqc,12,entangled,staged,no-cleanup,10,quest,2.6867397195928788e-14,1.5795413543132897e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,full-ram,no-reorder,10,aer,2.4424906541753444e-14,1.7704615622878734e-15,True,,,,,,
+rqc,12,entangled,staged,no-reorder,10,aer,2.4646951146678475e-14,1.7196954079925809e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,full-ram,no-reorder,10,quest,2.4424906541753444e-14,1.804310500079597e-15,True,,,,,,
+rqc,12,entangled,staged,no-reorder,10,quest,2.4424906541753444e-14,1.7475313975528564e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,full-ram,identity-init,10,aer,2.4424906541753444e-14,1.850425683734862e-15,True,,,,,,
+rqc,12,entangled,staged,identity-init,10,aer,2.4424906541753444e-14,1.9968254342687948e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,entangled,full-ram,identity-init,10,quest,2.4424906541753444e-14,1.7769586907724946e-15,True,,,,,,
+rqc,12,entangled,staged,identity-init,10,quest,2.4202861936828413e-14,1.804310500079597e-15,True,stages=6 trans=5 (half 0) bytes == pred,True,6,5,0,11.0
+rqc,12,entangled,full-ram,no-fuse,10,aer,2.353672812205332e-14,2.0368230485622257e-15,True,,,,,,
+rqc,12,entangled,staged,no-fuse,10,aer,2.2648549702353193e-14,2.191989889354429e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,full-ram,no-fuse,10,quest,2.353672812205332e-14,2.0368230485622257e-15,True,,,,,,
+rqc,12,entangled,staged,no-fuse,10,quest,2.2648549702353193e-14,2.191989889354429e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,12,entangled,full-ram,full,11,aer,2.4424906541753444e-14,2.0438831149605075e-15,True,,,,,,
+rqc,12,entangled,staged,full,11,aer,2.4424906541753444e-14,1.804310500079597e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,full,11,quest,2.4424906541753444e-14,1.8976978311347883e-15,True,,,,,,
+rqc,12,entangled,staged,full,11,quest,2.4202861936828413e-14,1.7999141228516972e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,staged,none,11,aer,2.4868995751603507e-14,1.4971380674747354e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,staged,none,11,quest,2.4868995751603507e-14,1.4971380674747354e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,no-cleanup,11,aer,2.6867397195928788e-14,1.5575001619475429e-15,True,,,,,,
+rqc,12,entangled,staged,no-cleanup,11,aer,2.6867397195928788e-14,1.5575001619475429e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,no-cleanup,11,quest,2.6645352591003757e-14,1.2616479777520376e-15,True,,,,,,
+rqc,12,entangled,staged,no-cleanup,11,quest,2.708944180085382e-14,1.3278461717159052e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,no-reorder,11,aer,2.4424906541753444e-14,1.8778580647858267e-15,True,,,,,,
+rqc,12,entangled,staged,no-reorder,11,aer,2.4424906541753444e-14,1.6495786835573208e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,no-reorder,11,quest,2.4202861936828413e-14,1.804310500079597e-15,True,,,,,,
+rqc,12,entangled,staged,no-reorder,11,quest,2.4202861936828413e-14,1.608459844285265e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,identity-init,11,aer,2.4424906541753444e-14,2.0438831149605075e-15,True,,,,,,
+rqc,12,entangled,staged,identity-init,11,aer,2.4424906541753444e-14,1.804310500079597e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,identity-init,11,quest,2.4424906541753444e-14,1.8976978311347883e-15,True,,,,,,
+rqc,12,entangled,staged,identity-init,11,quest,2.4202861936828413e-14,1.7999141228516972e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,no-fuse,11,aer,2.3314683517128287e-14,2.157708303956322e-15,True,,,,,,
+rqc,12,entangled,staged,no-fuse,11,aer,2.2870594307278225e-14,2.2948808949591865e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,12,entangled,full-ram,no-fuse,11,quest,2.3314683517128287e-14,2.157708303956322e-15,True,,,,,,
+rqc,12,entangled,staged,no-fuse,11,quest,2.2870594307278225e-14,2.2948808949591865e-15,True,stages=3 trans=2 (half 0) bytes == pred,True,3,2,0,5.0
+rqc,16,entangled,qiskit-sv,-,-,-,4.463096558993129e-14,2.689824052631525e-15,True,,,,,,
+rqc,16,entangled,plain,-,16,-,4.1522341120980855e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,16,entangled,full-ram,full,9,aer,3.708144902248023e-14,4.076743544789622e-15,True,,,,,,
+rqc,16,entangled,staged,full,9,aer,3.68594044175552e-14,3.989804307280614e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,entangled,full-ram,full,9,quest,3.708144902248023e-14,4.352550272154794e-15,True,,,,,,
+rqc,16,entangled,staged,full,9,quest,3.708144902248023e-14,4.169938290755803e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,entangled,staged,none,9,aer,4.04121180963557e-14,2.020620736801009e-15,True,stages=30 trans=29 (half 2) bytes == pred,True,30,29,2,57.5
+rqc,16,entangled,staged,none,9,quest,4.04121180963557e-14,2.020620736801009e-15,True,stages=30 trans=29 (half 2) bytes == pred,True,30,29,2,57.5
+rqc,16,entangled,full-ram,no-cleanup,9,aer,4.39648317751562e-14,2.0230707398802914e-15,True,,,,,,
+rqc,16,entangled,staged,no-cleanup,9,aer,4.3520742565306136e-14,1.898358996772549e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,entangled,full-ram,no-cleanup,9,quest,4.39648317751562e-14,2.482073350462003e-15,True,,,,,,
+rqc,16,entangled,staged,no-cleanup,9,quest,4.3298697960381105e-14,2.1113147756975525e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,entangled,full-ram,no-reorder,9,aer,3.708144902248023e-14,3.951090918076159e-15,True,,,,,,
+rqc,16,entangled,staged,no-reorder,9,aer,3.708144902248023e-14,4.145098096538656e-15,True,stages=29 trans=28 (half 3) bytes == pred,True,29,28,3,54.5
+rqc,16,entangled,full-ram,no-reorder,9,quest,3.68594044175552e-14,4.515054848144038e-15,True,,,,,,
+rqc,16,entangled,staged,no-reorder,9,quest,3.6637359812630166e-14,4.429127776777433e-15,True,stages=29 trans=28 (half 3) bytes == pred,True,29,28,3,54.5
+rqc,16,entangled,full-ram,identity-init,9,aer,3.6637359812630166e-14,4.5364146626793975e-15,True,,,,,,
+rqc,16,entangled,staged,identity-init,9,aer,3.6415315207705135e-14,4.428043136678696e-15,True,stages=26 trans=25 (half 1) bytes == pred,True,26,25,1,50.5
+rqc,16,entangled,full-ram,identity-init,9,quest,3.6637359812630166e-14,4.4712235159574715e-15,True,,,,,,
+rqc,16,entangled,staged,identity-init,9,quest,3.68594044175552e-14,4.407929154342951e-15,True,stages=26 trans=25 (half 1) bytes == pred,True,26,25,1,50.5
+rqc,16,entangled,full-ram,no-fuse,9,aer,3.6637359812630166e-14,3.972309050256609e-15,True,,,,,,
+rqc,16,entangled,staged,no-fuse,9,aer,3.6415315207705135e-14,4.326788810274709e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,entangled,full-ram,no-fuse,9,quest,3.6637359812630166e-14,3.972309050256609e-15,True,,,,,,
+rqc,16,entangled,staged,no-fuse,9,quest,3.6415315207705135e-14,4.326788810274709e-15,True,stages=25 trans=24 (half 2) bytes == pred,True,25,24,2,48.0
+rqc,16,entangled,full-ram,full,12,aer,3.708144902248023e-14,4.322650705043633e-15,True,,,,,,
+rqc,16,entangled,staged,full,12,aer,3.708144902248023e-14,4.229981630249876e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,entangled,full-ram,full,12,quest,3.708144902248023e-14,3.969889860598449e-15,True,,,,,,
+rqc,16,entangled,staged,full,12,quest,3.708144902248023e-14,3.923641864567506e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,entangled,staged,none,12,aer,4.04121180963557e-14,2.020620736801009e-15,True,stages=15 trans=14 (half 1) bytes == pred,True,15,14,1,28.5
+rqc,16,entangled,staged,none,12,quest,4.04121180963557e-14,2.020620736801009e-15,True,stages=15 trans=14 (half 1) bytes == pred,True,15,14,1,28.5
+rqc,16,entangled,full-ram,no-cleanup,12,aer,4.3520742565306136e-14,2.0717522065373197e-15,True,,,,,,
+rqc,16,entangled,staged,no-cleanup,12,aer,4.3520742565306136e-14,2.2286557750826842e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,entangled,full-ram,no-cleanup,12,quest,4.39648317751562e-14,1.9068796435157748e-15,True,,,,,,
+rqc,16,entangled,staged,no-cleanup,12,quest,4.39648317751562e-14,2.3093326603434688e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,entangled,full-ram,no-reorder,12,aer,3.708144902248023e-14,4.0329126879740835e-15,True,,,,,,
+rqc,16,entangled,staged,no-reorder,12,aer,3.68594044175552e-14,4.317647313701154e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,entangled,full-ram,no-reorder,12,quest,3.708144902248023e-14,4.3526882184434635e-15,True,,,,,,
+rqc,16,entangled,staged,no-reorder,12,quest,3.68594044175552e-14,3.945007633609019e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,entangled,full-ram,identity-init,12,aer,3.6637359812630166e-14,4.275162956147425e-15,True,,,,,,
+rqc,16,entangled,staged,identity-init,12,aer,3.68594044175552e-14,4.5410448058496735e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,entangled,full-ram,identity-init,12,quest,3.6637359812630166e-14,4.494261546509519e-15,True,,,,,,
+rqc,16,entangled,staged,identity-init,12,quest,3.68594044175552e-14,4.388817572178171e-15,True,stages=14 trans=13 (half 1) bytes == pred,True,14,13,1,26.5
+rqc,16,entangled,full-ram,no-fuse,12,aer,3.68594044175552e-14,4.021133817323562e-15,True,,,,,,
+rqc,16,entangled,staged,no-fuse,12,aer,3.6193270602780103e-14,4.335571587355742e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,entangled,full-ram,no-fuse,12,quest,3.68594044175552e-14,4.021133817323562e-15,True,,,,,,
+rqc,16,entangled,staged,no-fuse,12,quest,3.6193270602780103e-14,4.335571587355742e-15,True,stages=13 trans=12 (half 1) bytes == pred,True,13,12,1,24.5
+rqc,16,entangled,full-ram,full,15,aer,3.708144902248023e-14,4.098483197545722e-15,True,,,,,,
+rqc,16,entangled,staged,full,15,aer,3.68594044175552e-14,4.006773647713834e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,full,15,quest,3.708144902248023e-14,4.1866077638531895e-15,True,,,,,,
+rqc,16,entangled,staged,full,15,quest,3.68594044175552e-14,4.5410448058496735e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,staged,none,15,aer,4.04121180963557e-14,2.020620736801009e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,staged,none,15,quest,4.04121180963557e-14,2.020620736801009e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,no-cleanup,15,aer,4.4853010194856324e-14,2.356683253143813e-15,True,,,,,,
+rqc,16,entangled,staged,no-cleanup,15,aer,4.4853010194856324e-14,2.277029162821411e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,no-cleanup,15,quest,4.440892098500626e-14,2.26284051079003e-15,True,,,,,,
+rqc,16,entangled,staged,no-cleanup,15,quest,4.440892098500626e-14,2.235074545004987e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,no-reorder,15,aer,3.68594044175552e-14,4.056071767380009e-15,True,,,,,,
+rqc,16,entangled,staged,no-reorder,15,aer,3.68594044175552e-14,4.407929154342951e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,no-reorder,15,quest,3.6637359812630166e-14,4.103168518535521e-15,True,,,,,,
+rqc,16,entangled,staged,no-reorder,15,quest,3.68594044175552e-14,4.361920681864192e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,identity-init,15,aer,3.6637359812630166e-14,4.255455152362498e-15,True,,,,,,
+rqc,16,entangled,staged,identity-init,15,aer,3.6637359812630166e-14,4.330422267741667e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,identity-init,15,quest,3.6637359812630166e-14,4.515054848144038e-15,True,,,,,,
+rqc,16,entangled,staged,identity-init,15,quest,3.68594044175552e-14,4.560571731626974e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,no-fuse,15,aer,3.68594044175552e-14,3.945007633609019e-15,True,,,,,,
+rqc,16,entangled,staged,no-fuse,15,aer,3.6415315207705135e-14,4.683406697950727e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,16,entangled,full-ram,no-fuse,15,quest,3.68594044175552e-14,3.945007633609019e-15,True,,,,,,
+rqc,16,entangled,staged,no-fuse,15,quest,3.6415315207705135e-14,4.683406697950727e-15,True,stages=4 trans=3 (half 0) bytes == pred,True,4,3,0,7.0
+rqc,20,entangled,plain,-,20,-,6.94999613415348e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,20,entangled,full-ram,full,14,aer,6.061817714453355e-14,5.312494360216562e-15,True,,,,,,
+rqc,20,entangled,staged,full,14,aer,6.061817714453355e-14,5.209701005622268e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,entangled,full-ram,full,14,quest,6.061817714453355e-14,5.16964504562166e-15,True,,,,,,
+rqc,20,entangled,staged,full,14,quest,6.039613253960852e-14,5.21476422502539e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,entangled,staged,none,14,aer,6.705747068735946e-14,2.192524429714258e-15,True,stages=24 trans=23 (half 0) bytes == pred,True,24,23,0,47.0
+rqc,20,entangled,staged,none,14,quest,6.705747068735946e-14,2.192524429714258e-15,True,stages=24 trans=23 (half 0) bytes == pred,True,24,23,0,47.0
+rqc,20,entangled,full-ram,no-fuse,14,aer,6.061817714453355e-14,4.917187462602114e-15,True,,,,,,
+rqc,20,entangled,staged,no-fuse,14,aer,5.950795411990839e-14,5.67864170485563e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,entangled,full-ram,no-fuse,14,quest,6.061817714453355e-14,4.917187462602114e-15,True,,,,,,
+rqc,20,entangled,staged,no-fuse,14,quest,5.950795411990839e-14,5.67864170485563e-15,True,stages=20 trans=19 (half 2) bytes == pred,True,20,19,2,38.0
+rqc,20,entangled,full-ram,no-reorder,14,aer,6.106226635438361e-14,4.917187462602114e-15,True,,,,,,
+rqc,20,entangled,staged,no-reorder,14,aer,6.084022174945858e-14,5.2395420191728095e-15,True,stages=23 trans=22 (half 2) bytes == pred,True,23,22,2,44.0
+rqc,20,entangled,full-ram,no-reorder,14,quest,6.150635556423367e-14,4.7190752851273626e-15,True,,,,,,
+rqc,20,entangled,staged,no-reorder,14,quest,6.106226635438361e-14,4.713824166792638e-15,True,stages=23 trans=22 (half 2) bytes == pred,True,23,22,2,44.0
+rqc,20,entangled,full-ram,full,17,aer,6.128431095930864e-14,4.6803724435370996e-15,True,,,,,,
+rqc,20,entangled,staged,full,17,aer,6.128431095930864e-14,4.928074603057273e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,entangled,full-ram,full,17,quest,6.150635556423367e-14,4.713824166792638e-15,True,,,,,,
+rqc,20,entangled,staged,full,17,quest,6.128431095930864e-14,4.869395089569923e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,entangled,staged,none,17,aer,6.705747068735946e-14,2.192524429714258e-15,True,stages=12 trans=11 (half 0) bytes == pred,True,12,11,0,23.0
+rqc,20,entangled,staged,none,17,quest,6.705747068735946e-14,2.192524429714258e-15,True,stages=12 trans=11 (half 0) bytes == pred,True,12,11,0,23.0
+rqc,20,entangled,full-ram,no-fuse,17,aer,6.061817714453355e-14,4.846076219362321e-15,True,,,,,,
+rqc,20,entangled,staged,no-fuse,17,aer,5.950795411990839e-14,5.573860184103302e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,entangled,full-ram,no-fuse,17,quest,6.061817714453355e-14,4.846076219362321e-15,True,,,,,,
+rqc,20,entangled,staged,no-fuse,17,quest,5.950795411990839e-14,5.573860184103302e-15,True,stages=8 trans=7 (half 1) bytes == pred,True,8,7,1,14.5
+rqc,20,entangled,full-ram,no-reorder,17,aer,6.039613253960852e-14,5.108018563224364e-15,True,,,,,,
+rqc,20,entangled,staged,no-reorder,17,aer,6.061817714453355e-14,4.914627137059376e-15,True,stages=11 trans=10 (half 0) bytes == pred,True,11,10,0,21.0
+rqc,20,entangled,full-ram,no-reorder,17,quest,6.128431095930864e-14,4.704599031322485e-15,True,,,,,,
+rqc,20,entangled,staged,no-reorder,17,quest,6.128431095930864e-14,4.704599031322485e-15,True,stages=11 trans=10 (half 0) bytes == pred,True,11,10,0,21.0
+rqc,24,product,plain,-,24,-,5.240252676230739e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,24,product,staged,full,19,quest,4.6629367034256575e-14,5.311187091307956e-15,True,stages=17 trans=16 (half 0) bytes == pred,True,17,16,0,33.0
+rqc,24,product,staged,none,19,quest,4.796163466380676e-14,2.9936786116183888e-15,True,stages=22 trans=21 (half 1) bytes == pred,True,22,21,1,42.0
+rqc,24,product,staged,full,22,quest,4.796163466380676e-14,4.78498864925074e-15,True,stages=5 trans=4 (half 0) bytes == pred,True,5,4,0,9.0
+rqc,24,product,staged,none,22,quest,4.796163466380676e-14,2.9936786116183888e-15,True,stages=9 trans=8 (half 0) bytes == pred,True,9,8,0,17.0
+rqc,24,entangled,plain,-,24,-,9.681144774731365e-14,0.0,True,bitwise-equal=True,,,,,
+rqc,24,entangled,full-ram,full,19,quest,9.015010959956271e-14,5.9818744723116e-15,True,,,,,,
+rqc,24,entangled,staged,full,19,quest,9.015010959956271e-14,6.053372402677354e-15,True,stages=17 trans=16 (half 0) bytes == pred,True,17,16,0,33.0

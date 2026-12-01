@@ -1,0 +1,5 @@
+circuit,config,ops,passes,io_gib,pred_io_gib,total_min,stage_min,transition_min
+QFT n=29 (w=24),full,407,11.0,176.0,176.0,12.53,11.04,1.49
+QFT n=29 (w=24),none,435,12.0,192.0,192.0,14.79,13.37,1.41
+RQC n=30 (w=25),full,246,30.5,976.0,976.0,20.8,13.25,7.55
+RQC n=30 (w=25),none,1642,38.5,1232.0,1232.0,88.99,80.57,8.42
