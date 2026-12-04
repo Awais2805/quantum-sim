@@ -16,6 +16,7 @@ from qiskit.circuit.library import UnitaryGate
 from qiskit.quantum_info import Operator, random_unitary
 
 import circuits
+import backends
 import frontends
 import qops
 from frontends import qasm2 as fe_qasm2
@@ -126,15 +127,20 @@ QSIM = """3
 def test_qsim():
     ref = QuantumCircuit(3)
     ref.h(0); ref.h(1); ref.cx(0, 2); ref.t(1); ref.cz(1, 2); ref.s(0); ref.x(1)
-    out, meta = fe_qsim.loads(QSIM)
-    assert equiv(out, ref), "qsim circuit not equivalent"
-    assert meta["final_measure"] == [0, 1, 2]
-    raises(NotImplementedError, fe_qsim.loads, "2\n0 rx 0 0.5\n")
+    out = fe_qsim.loads(QSIM)
+    assert equiv(backends.emit(out, "qiskit"), ref), "qsim circuit not equivalent"
+    assert out.meta["final_measure"] == [0, 1, 2]
+    ref2 = QuantumCircuit(2)
+    ref2.rx(0.3, 0); ref2.ry(-0.4, 1); ref2.cp(-0.7, 0, 1); ref2.rz(0.5, 0); ref2.sx(1); ref2.swap(0, 1)
+    out2 = fe_qsim.loads("2\n0 rx 0 0.3\n0 ry 1 -0.4\n1 cp 0 1 0.7\n2 rz 0 0.5\n2 x_1_2 1\n3 sw 0 1\n")
+    assert equiv(backends.emit(out2, "qiskit"), ref2), "qsim parameterised gates not equivalent (cp sign?)"
+    raises(ValueError, fe_qsim.loads, "2\n0 rx 0\n")                 # missing angle
+    raises(ValueError, fe_qsim.loads, "2\n0 rx 0 nan\n")
     raises(NotImplementedError, fe_qsim.loads, "3\n0 c 0 1 h 2\n")
     raises(ValueError, fe_qsim.loads, "2\n0 h 0\n0 cz 0 1\n")       # same time, same qubit
     raises(ValueError, fe_qsim.loads, "2\n1 h 0\n0 h 1\n")          # time goes back
     raises(ValueError, fe_qsim.loads, "2\n0 m 0\n1 h 0\n")          # mid-circuit measurement
-    print("qsim h/cnot/cz/t/s/x/id1/m: ok (bit order k -> qubit k UNVERIFIED, E-F5)")
+    print("qsim h/cnot/cz/t/s/x/id1/m/rx/ry/rz/cp/x_1_2/sw: ok")
 
 
 def test_dispatch():

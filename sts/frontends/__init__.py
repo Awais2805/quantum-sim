@@ -3,7 +3,7 @@
     QuantumCircuit  Qiskit (frontends.qiskit)
     .qasm           OpenQASM 2.0 (frontends.qasm2)
     .qops           .qops v1 file, e.g. from the QuEST API recorder (frontends.qops)
-    .qsim, .txt     qsim text format (frontends.qsim; bit order unverified, E-F5)
+    .qsim, .txt     qsim text format (frontends.qsim)
 """
 from pathlib import Path
 

@@ -3,33 +3,52 @@
     <number of qubits>
     <time> <gate name> <qubits...> <params...>      one gate per line
 
-The doc says the format is "no longer actively maintained" and does not state the bit order or
-the exact matrices / sign conventions of most parametrised gates. cirq / qsimcirq are not
-installed here, so nothing below has been checked against qsim itself.
-
-UNVERIFIED (pending experiment E-F5): qsim qubit k is taken to be logical qubit k (bit k of the
-state index, as in Qiskit, where qubit 0 is the least significant bit). If qsim orders bits the other way,
-every circuit read here is mirrored.
+Conventions were checked against upstream qsim v0.22.0 (commit 7deff0d): qsim qubit k is logical
+qubit k (bit k of the state index, as in Qiskit), and cnot is `cnot <control> <target>`.
+Matrices follow qsim's lib/gates_qsim.h. Note the sign: qsim `cp q0 q1 phi` is
+diag(1, 1, 1, e^{-i phi}), i.e. Qiskit cp(-phi). rx, ry, rz match Qiskit.
 
 Gates are emitted directly as ir.Gates (no Qiskit); meta = {"source": "qsim", "final_measure": [...]}.
-
-Supported, because their matrices do not depend on any convention: h, t, x, y, z, s (1 qubit),
-cz, cnot (2 qubits; cnot taken as `cnot <control> <target>`, emitted as "cx"), id1 / id2
-(dropped), and m <qubits...> as a final measurement into meta["final_measure"] (rejected if a later
-gate or m touches the qubit).
-x_1_2, y_1_2, rx, ry, rz, rxy, hz_1_2, is, fs, cp and controlled gates (`c ...`) raise
-NotImplementedError until E-F5 pins down their conventions.
+x_1_2, rx, ry, rz, cp, sw and cx become named gates; y_1_2, hz_1_2, rxy, is and fs become dense
+gates. id1 / id2 are dropped; m <qubits...> is a final measurement into meta["final_measure"]
+(rejected if a later gate or m touches the qubit). Controlled gates (`c ...`) raise
+NotImplementedError. Angles are plain finite numbers in radians.
 
 Gates are applied in file order. Times must not decrease, and gates with equal time must act on
 disjoint qubits (otherwise their order would be ambiguous); both are checked.
 """
 
+import numpy as np
+
 from ir import Circuit, Gate
 
-_ONE = {"h", "t", "x", "y", "z", "s"}
-_TWO = {"cz": "cz", "cnot": "cx"}
+# qsim name -> (number of qubits, number of params, IR gate name, parameter sign)
+_NAMED = {g: (1, 0, g, 1) for g in ("h", "t", "x", "y", "z", "s")}
+_NAMED.update({"x_1_2": (1, 0, "sx", 1), "rx": (1, 1, "rx", 1), "ry": (1, 1, "ry", 1),
+               "rz": (1, 1, "rz", 1), "cz": (2, 0, "cz", 1), "cnot": (2, 0, "cx", 1),
+               "cx": (2, 0, "cx", 1), "sw": (2, 0, "swap", 1), "cp": (2, 1, "cp", -1)})
 _IDS = {"id1": 1, "id2": 2}
-_UNVERIFIED = {"x_1_2", "y_1_2", "rx", "ry", "rz", "rxy", "hz_1_2", "is", "fs", "cp", "c"}
+_R = 1 / np.sqrt(2)
+
+
+def _rxy(theta, phi):
+    c, s = np.cos(phi / 2), np.sin(phi / 2)
+    return [[c, -1j * np.exp(-1j * theta) * s], [-1j * np.exp(1j * theta) * s, c]]
+
+
+def _fs(theta, phi):
+    c, s = np.cos(theta), -1j * np.sin(theta)
+    return [[1, 0, 0, 0], [0, c, s, 0], [0, s, c, 0], [0, 0, 0, np.exp(-1j * phi)]]
+
+
+# qsim name -> (number of qubits, number of params, params -> matrix); all symmetric in operands
+_DENSE = {
+    "y_1_2": (1, 0, lambda: [[0.5 + 0.5j, -0.5 - 0.5j], [0.5 + 0.5j, 0.5 + 0.5j]]),
+    "hz_1_2": (1, 0, lambda: [[0.5 + 0.5j, -1j * _R], [_R, 0.5 + 0.5j]]),
+    "rxy": (1, 2, _rxy),
+    "is": (2, 0, lambda: [[1, 0, 0, 0], [0, 0, 1j, 0], [0, 1j, 0, 0], [0, 0, 0, 1]]),
+    "fs": (2, 2, _fs),
+}
 
 
 def loads(text):
@@ -45,21 +64,25 @@ def loads(text):
         if len(tok) < 2:
             raise ValueError(f"qsim line {lineno}: expected '<time> <gate> <qubits...>'")
         time, name, args = int(tok[0]), tok[1], tok[2:]
-        if name in _UNVERIFIED:
-            raise NotImplementedError(f"qsim gate {name}: convention unverified (E-F5)")
-        if name in _ONE:
-            nq = 1
-        elif name in _TWO:
-            nq = 2
+        if name == "c":
+            raise NotImplementedError("qsim controlled gates (`c ...`) are not supported")
+        npar = 0
+        if name in _NAMED:
+            nq, npar = _NAMED[name][:2]
+        elif name in _DENSE:
+            nq, npar = _DENSE[name][:2]
         elif name in _IDS:
             nq = _IDS[name]
         elif name == "m":
             nq = len(args)
         else:
             raise ValueError(f"qsim line {lineno}: unknown gate '{name}'")
-        if len(args) != nq or nq == 0:
-            raise ValueError(f"qsim line {lineno}: '{name}' takes {nq or 'at least 1'} qubit(s), no params; got {args}")
-        qubits = [int(a) for a in args]
+        if len(args) != nq + npar or nq == 0:
+            raise ValueError(f"qsim line {lineno}: '{name}' takes {nq or 'at least 1'} qubit(s) and {npar} param(s); got {args}")
+        qubits = [int(a) for a in args[:nq]]
+        params = [float(a) for a in args[nq:]]
+        if not np.isfinite(params).all():
+            raise ValueError(f"qsim line {lineno}: non-finite parameter in {args[nq:]}")
         if any(not 0 <= q < n for q in qubits):
             raise ValueError(f"qsim line {lineno}: qubit out of range 0..{n - 1}: {qubits}")
 
@@ -78,10 +101,11 @@ def loads(text):
                 raise ValueError(f"qsim line {lineno}: qubit {q} used after its measurement (mid-circuit measurement is not supported)")
             if name == "m":
                 measured.append(q)
-        if name in _ONE:
-            out.gates.append(Gate(qubits, "named", name))
-        elif name in _TWO:
-            out.gates.append(Gate(qubits, "named", _TWO[name]))
+        if name in _NAMED:
+            ir_name, sign = _NAMED[name][2:]
+            out.gates.append(Gate(qubits, "named", ir_name, [sign * p for p in params]))
+        elif name in _DENSE:
+            out.gates.append(Gate(qubits, "dense", data=_DENSE[name][2](*params)))
     return out
 
 
