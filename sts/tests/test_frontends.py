@@ -53,9 +53,10 @@ def test_roundtrip():
     for kind in circuits.KINDS:
         for n in range(4, 13):
             qc = circuits.build(kind, n)
-            out, meta = fe_qasm2.loads(qasm2.dumps(qc))
+            circ = fe_qasm2.loads(qasm2.dumps(qc))
+            out = backends.emit(circ, "qiskit")
             assert equiv(out, qc), f"{kind} n={n}: round trip not equivalent"
-            assert meta["final_measure"] == []
+            assert circ.meta["final_measure"] == []
             qops.encode(out)  # every gate has a .qops mapping
     print("roundtrip qft/rqc n=4..12: ok")
 
@@ -79,22 +80,23 @@ measure q[2] -> c[2];
     ref.cp(0.7, 0, 1)
     ref.ccx(0, 1, 2)
     ref.rzz(0.8, 1, 2)
-    out, meta = fe_qasm2.loads(src)
+    circ = fe_qasm2.loads(src)
+    out = backends.emit(circ, "qiskit")
     names = [i.operation.name for i in out.data]
     assert equiv(out, ref), "fixture not equivalent"
     assert "measure" not in names and "barrier" not in names
-    assert meta["final_measure"] == [0, 2], meta
+    assert circ.meta["final_measure"] == [0, 2], circ.meta
     diag = [i for i in out.data if i.operation.name == "unitary"]
     assert len(diag) == 3 and all(is_diagonal(i.operation) for i in diag), names  # u1, cu1, rzz
     assert [[out.find_bit(q).index for q in i.qubits] for i in diag] == [[0], [0, 1], [1, 2]]
     assert sum(c == qops.Op.DIAG for c, *_ in qops.encode(out)) == 3
 
-    rzz, _ = fe_qasm2.loads(HEADER + "qreg q[2];\nrzz(0.8) q[0],q[1];\n")
-    assert [i.operation.name for i in rzz.data] == ["unitary"], "rzz must not become cx.rz.cx"
+    rzz = fe_qasm2.loads(HEADER + "qreg q[2];\nrzz(0.8) q[0],q[1];\n")
+    assert [g.kind for g in rzz.gates] == ["diag"], "rzz must not become cx.rz.cx"
     mcp = QuantumCircuit(4)
-    mcp.mcp(0.3, [0, 1, 2], 3)  # Operator() has 3.9e-16 off-diagonal: needs common.DIAG_ATOL
-    low, _ = frontends.lower(mcp)
-    assert [i.operation.name for i in low.data] == ["unitary"] and equiv(low, mcp)
+    mcp.mcp(0.3, [0, 1, 2], 3)  # Operator() has 3.9e-16 off-diagonal
+    low = frontends.load(mcp)
+    assert [g.kind for g in low.gates] == ["diag"] and equiv(backends.emit(low, "qiskit"), mcp)
     print(f"fixture u1/u2/u3/cu1/ccx/rzz + measures, mcphase(3 ctrl): ok  (gates: {names})")
 
 
@@ -152,10 +154,12 @@ def test_dispatch():
         (d / "a.qasm").write_text(qasm2.dumps(qc))
         (d / "a.qsim").write_text(QSIM)
         qops.write_qops(qc, d / "a.qops")
-        assert equiv(frontends.load(d / "a.qasm")[0], qc)
-        out = frontends.load(d / "a.qops")[0]
-        assert equiv(out, qc) and dict(out.count_ops())["unitary"] == 2
-        assert frontends.load(d / "a.qsim")[1]["final_measure"] == [0, 1, 2]
+        assert equiv(backends.emit(frontends.load(d / "a.qasm"), "qiskit"), qc)
+        out = frontends.load(d / "a.qops")
+        assert equiv(backends.emit(out, "qiskit"), qc)
+        assert [(g.kind, g.qubits) for g in out.gates if g.kind != "named"] == [
+            ("dense", (1, 3)), ("diag", (0, 4))]
+        assert frontends.load(d / "a.qsim").meta["final_measure"] == [0, 1, 2]
     print("dispatcher .qasm/.qsim/.qops: ok")
 
 
@@ -185,7 +189,7 @@ def experiment_b2():
           f"{[i.operation.name for i in back.data]}; fully decomposed gate set {names}")
     print(f"E-B2: reloaded 'unitary' is {type(back.data[1].operation).__name__}, "
           f"UnitaryGate: {isinstance(back.data[1].operation, UnitaryGate)}")
-    out, _ = frontends.lower(back)
+    out = backends.emit(frontends.load(back), "qiskit")
     print(f"E-B2: after lower: equiv = {equiv(out, qc)}, {len(out.data)} gates "
           f"{dict(out.count_ops())}, .qops ops {len(qops.encode(out))}")
 
