@@ -118,9 +118,9 @@ def stage_op(m, phys_q, w):
         for i, j in enumerate(win):
             full += ((idx >> i) & 1) << j
         blk = m[np.ix_(full, full)]
-        # rtol=0: numpy's default rtol=1e-5 would skip cp(theta) blocks with theta < 1e-5
-        # (QFT's smallest angles from n = 19)
-        blocks[bits] = None if np.allclose(blk, np.eye(len(idx)), rtol=0, atol=ATOL) else blk
+        # Tolerance-based identity matching can erase a small but meaningful diagonal phase.
+        # Preserve every represented difference; exact identity blocks are still skipped.
+        blocks[bits] = None if np.array_equal(blk, np.eye(len(idx), dtype=blk.dtype)) else blk
     return StageOp([phys_q[j] for j in win], [phys_q[j] for j in chk], blocks)
 
 

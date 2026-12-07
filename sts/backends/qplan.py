@@ -18,7 +18,8 @@ def _block(blk):
         return struct.pack("<B", SKIP)
     d = np.diag(blk)
     if np.all(np.abs(blk - np.diag(d)) <= ATOL):
-        if np.all(np.abs(d - d[0]) <= ATOL):        # c*I, also every 1x1 (kw = 0) block
+        # Do not erase a small relative phase by encoding it as a scalar block.
+        if np.array_equal(d, np.full_like(d, d[0])):  # c*I, also every 1x1 (kw = 0) block
             return struct.pack("<B", SCALAR) + np.asarray(d[:1], dtype="<c16").tobytes()
         return struct.pack("<B", DIAG) + np.ascontiguousarray(d, dtype="<c16").tobytes()
     return struct.pack("<B", DENSE) + np.ascontiguousarray(blk, dtype="<c16").tobytes()
